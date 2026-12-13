@@ -1,0 +1,1341 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LightSeed · 微光学堂</title><style>:root{--ink:#173c34;--mut:#68817b;--green:#08795d;--edge:#e1e9e3;--pale:#e8f6ef;--shadow:0 4px 13px #254d3a06;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",Arial,sans-serif;color:var(--ink);background:#f7f9f5;font-size:16px}
+*{box-sizing:border-box}body,h1,h2,h3,p,blockquote{margin:0}button,input{font:inherit;color:inherit}button,.upload{border:0;background:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0;font-weight:550;transition:color .15s,background .15s,transform .15s;line-height:1.4}button:hover{color:var(--green)}button:disabled{cursor:default}button:focus-visible,input:focus-visible,.upload:focus-within{outline:3px solid #438cdd;outline-offset:4px}
+svg{display:block;flex:none}input{min-width:0;background:white;border:1px solid #d8e4de;border-radius:12px;padding:12px}
+h1{font-size:32px;line-height:1.26;letter-spacing:-.025em}h2{font-size:22px;letter-spacing:-.02em}h3{font-size:17px;margin:22px 0 8px}p{color:#49655e;line-height:1.75}small,.tiny{font-size:13px;font-weight:450;line-height:1.6;color:#617870}.wrap{width:min(1160px,90%);margin-inline:auto}header{background:white;border-bottom:1px solid var(--edge)}.header,.tools,nav,.row,.actions,.buddy,footer,footer span,.eyebrow,.tiny,.start,.strip b,.pointLabel,.measure,.toggle{display:flex;align-items:center}.row,.header,footer{justify-content:space-between;gap:12px}.header{min-height:78px}.brand{font-family:"Trebuchet MS",Arial,sans-serif;color:#125340;font-size:25px;font-weight:800;letter-spacing:-1.15px}.header .brand{gap:9px}
+nav{gap:clamp(12px,2.35vw,38px);align-self:stretch}nav button{position:relative;color:#506760;font-weight:550;font-size:15px}nav .selected{color:var(--green);font-weight:680}nav .selected:after{content:"";height:3px;position:absolute;bottom:0;left:4px;right:4px;background:var(--green);border-radius:4px}
+.tools{gap:15px;color:#49645d}.lang,.profile{font-size:14px}.icon{width:36px;height:36px;border-radius:50%}.icon:hover,.lang:hover{background:#f1f7f3}.profile{border-left:1px solid #e0e9e3;padding-left:18px;color:var(--ink)}.profile b{max-width:78px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.avatar{border-radius:50%;background:#fff1cd;width:37px;height:37px;display:grid;place-items:center;overflow:hidden;flex:none}.avatar svg{width:87%;height:94%;margin-top:2px}
+.main{padding:30px 0 24px}.hero{position:relative;background:#e0f4e4;isolation:isolate;overflow:hidden;border-radius:25px;height:clamp(252px,22.8vw,294px);display:flex;align-items:center}.land{height:100%;width:auto;position:absolute;right:0;top:0;z-index:-1}.intro{padding:0 0 0 4.8%;max-width:51%}.eyebrow,.label{color:#237758;font-size:14px;letter-spacing:.035em;font-weight:600;gap:9px}.eyebrow svg{color:#df9223;stroke-width:2.5}.intro h1{font-size:clamp(36px,3.3vw,48px);margin:12px 0 7px;color:#103f32;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.04em}.intro p{font-size:17px;color:#42665a}.primary,.secondary,.upload{border-radius:12px;background:var(--green);color:white;font-weight:600;padding:13px 21px;font-size:15px;gap:12px}.primary:hover,.upload:hover{background:#05624b;color:white;transform:translateY(-1px)}.primary:disabled{opacity:.45;transform:none}.secondary{background:var(--pale);color:var(--green)}.secondary:hover{background:#d5efe2}.hero .primary{margin-top:24px;padding:14px 23px;box-shadow:0 4px 8px #12624a18;font-size:16px}.dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,30.8%);gap:28px;align-items:start;margin-top:30px}.rowtitle{margin:3px 0 18px}.link{color:var(--green);font-size:14px;font-weight:600;gap:5px}.link:hover{text-decoration:underline;text-underline-offset:4px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.course,.panel,.labteaser,.strip{border-radius:20px;border:1px solid var(--edge);background:#fff;box-shadow:var(--shadow)}.course{display:block;text-align:left;overflow:hidden;min-width:0}.course:hover,.labteaser:hover{transform:translateY(-3px);box-shadow:0 6px 20px #193b3010}.cover{display:flex;justify-content:center;position:relative;overflow:hidden;height:clamp(119px,10.3vw,146px);background-color:var(--color);background-image:radial-gradient(ellipse at 8% 10%,#ffffff4d 0 16%,transparent 16.4%),radial-gradient(ellipse at 96% 112%,#ffffff5c 0 24%,transparent 24.4%)}.cover svg{height:100%;max-width:100%}.c0{--color:#ffedc5}.c1{--color:#d9edfd}.c2{--color:#ebe3fc}.coursebody{padding:16px 19px 19px;display:flex;flex-direction:column}.course strong{font-size:19px;line-height:1.3;margin:4px 0 10px}.tiny{gap:5px;flex-wrap:wrap}.tiny i{width:3px;height:3px;border-radius:4px;background:#8c9d98;margin:0 3px}.start{color:var(--green);gap:7px;padding-top:18px;font-size:14px;font-weight:600}.track{height:8px;border-radius:9px;overflow:hidden;background:#eaf0eb}.track span{height:100%;display:block;background:#2ca57a;border-radius:9px}.course .track{margin:15px 0 4px;height:6px}.labteaser{width:100%;padding:17px 22px;margin-top:18px;background:#ecf5eb;text-align:left;gap:16px;border-color:#dcebdc;justify-content:start}.labteaser>svg{margin-left:auto;color:var(--green)}.labteaser small{display:block;margin-top:4px}.labicon{width:44px;height:44px;border-radius:13px;background:#d4ecdb;color:#1a805f;display:grid;place-items:center;flex:none}.panel,.strip{padding:26px}.tutor{align-self:stretch;padding:22px;display:flex;flex-direction:column;gap:17px;background:linear-gradient(150deg,#eff9f2 0,white 42%);min-width:0}.buddy{gap:12px}.buddy .avatar{width:48px;height:48px;background:#deefca}.buddy h2{font-size:19px}.tutor .icon{color:#728c84}.buddy small{display:flex;gap:6px;align-items:center;color:#44836b}.buddy i{width:7px;height:7px;border-radius:50%;background:#3eb47d}
+#messages{display:flex;flex-direction:column;gap:12px;max-height:min(46vh,370px);overflow-y:auto}.bubble{background:#edf6ef;padding:14px 16px;border-radius:4px 16px 16px;line-height:1.7;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere;flex:none}.bubble small{display:block;margin-bottom:4px;font-weight:650;color:var(--green)}.mine{margin-left:auto;max-width:92%;background:#14775d;color:white;border-radius:16px 4px 16px 16px}.prompts{display:flex;flex-direction:column;gap:9px;align-items:start}.prompt{border-radius:24px;border:1px solid #cfe4d7;color:#226c55;padding:8px 13px;text-align:left;font-size:14px;font-weight:500;background:#fff}.prompt:hover{background:var(--pale)}.prompt svg{color:#339774}
+.field{margin-top:auto;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 14px;border-radius:15px;border:1px solid #d7e3dc;background:#fff}.field:focus-within{border-color:#0a9670;box-shadow:0 0 0 3px #d9f0e7}.field input{flex:1;font-size:14px;padding:0;border:0;outline:none}.field .primary{padding:9px 13px;font-size:14px}.tutor .field .primary{padding:9px;border-radius:11px}footer{margin-top:32px;color:var(--mut);font-size:13px}footer span{gap:6px}footer .link{color:var(--mut);font-size:13px}
+.heading{margin:10px 0 24px}.heading p{margin-top:9px}.strip{background:#e1f2e6;margin-bottom:24px}.strip b{gap:10px}.main>.dashboard:first-child{margin-top:0}.reading{margin-top:19px;overflow:hidden}.reading .cover{margin:-26px -26px 22px;height:190px}.reading h1{margin:8px 0 16px}.reading p{margin-bottom:16px}.reading blockquote,.test blockquote{padding:17px;background:var(--pale);border-radius:14px;margin:16px 0;line-height:1.7}.actions{gap:10px;flex-wrap:wrap;margin-top:20px}
+.test{max-width:760px;margin:15px auto;padding:34px}.test .track{margin:20px 0 38px}.test h2{margin:12px 0 20px;line-height:1.6}.choices{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:26px 0}.choices button,.mark{border:1px solid #d5e1d8;border-radius:14px;padding:16px;font-size:20px;justify-content:start;gap:20px}.choices b{background:#f1f5f2;color:#507366;padding:6px 10px;border-radius:8px;font-size:14px}.choices button:enabled:hover,.good,.chosen{background:#e3f7ea!important;border-color:#43a97b!important;color:#13553e}.bad{background:#fff2e6;border-color:#eeac79!important;color:#964216}.feedback{padding:18px;line-height:1.8;border-radius:12px;margin-bottom:20px}.test p{margin:14px 0}.review{padding:22px 0 0;margin-top:20px;border-top:1px solid var(--edge);line-height:1.65;overflow-wrap:anywhere}.review p{margin:5px 0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}.metrics h2{font-size:29px;color:var(--green);margin-top:8px}.main>.panel+.panel{margin-top:20px}.skill{margin-top:22px}.skill .track{margin:9px 0 5px}.muted{font-size:14px;color:#61746e;margin:15px 0}.review button{flex:none}
+dialog{color:inherit;padding:28px;border:0;border-radius:22px;width:min(93%,470px);box-shadow:0 20px 100px #08362620}dialog::backdrop{background:#092e2980}dialog p{margin:14px 0;font-size:15px}dialog .field{margin:24px 0 15px}dialog .list{display:flex;width:100%;justify-content:start;padding:10px;border-block-end:1px solid var(--edge)}.list:hover{background:var(--pale)}.list>svg{margin-left:auto}.toggle{gap:9px;font-weight:600}.toggle input{accent-color:var(--green);height:18px;width:18px}#configState{color:#a44526}#toast{display:none;position:fixed;z-index:8;background:#164e3f;border-radius:18px;padding:13px 22px;bottom:28px;left:50%;transform:translateX(-50%);color:white}#toast.show{display:block}
+.labgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}.labgrid .panel{margin:0}.labgrid .row h2{font-size:18px}.labgrid .row button{flex:none}.labgrid .muted{margin-bottom:0}#board{position:relative;margin:20px auto 10px;line-height:0;width:fit-content;max-width:100%;border-radius:14px;overflow:hidden}#board img{max-height:65vh;display:block;max-width:100%;height:auto;width:auto;user-select:none}#board>svg:first-child{width:680px;max-width:100%;height:auto}#overlay{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.upload{position:relative}.upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.pointLabel{font-weight:680;gap:9px}.pointLabel b{border-radius:50%;padding:3px;background:#b95813;color:#fff;min-width:26px;text-align:center}.green b{background:var(--green)}.steps p{margin:8px 0 12px;font-size:14px}.measure{margin-bottom:24px;gap:10px;font-size:14px}.measure input{width:92px}.mark{padding:7px 13px;font-size:16px;border-radius:10px}.mark:disabled{opacity:.5}.steps .actions{margin:10px 0}.value{padding:17px;margin:16px 0;background:#eff7ed;border-radius:14px}.value h1{margin:4px 0;color:#117954}.steps .primary{width:100%}
+[hidden]{display:none!important}
+@media(max-width:1080px){
+ .wrap{width:93%}.dashboard{gap:18px;grid-template-columns:minmax(0,1fr) 290px}.cards{gap:12px}.coursebody{padding:14px}.tutor{padding:17px;gap:14px}.intro{padding-left:4%}.intro p{font-size:16px}.tools{gap:8px}.profile{padding-left:10px}nav{gap:18px}nav button{font-size:14px;gap:6px}.brand{font-size:22px}.profile b{display:none}.cover{height:112px}.tiny{font-size:12px}.course strong{font-size:17px}
+}
+@media(max-width:930px){
+ .dashboard,.labgrid{grid-template-columns:1fr}.intro{max-width:48%}.hero{height:238px}.land{right:-66px}.prompts{flex-direction:row;flex-wrap:wrap}.profile>svg{display:none}.header{flex-wrap:wrap;gap:0;padding-top:12px}.wrap{width:92%}nav{order:3;width:100%;height:53px;justify-content:space-around;gap:0}nav button{padding-inline:6px}.main{padding-top:20px}.coursebody{padding:17px}.cover{height:130px}.dashboard{gap:22px}.profile b{display:block}.test{margin-top:0}.steps .primary{width:auto}
+}
+@media(max-width:700px){
+ .hero{height:212px}.intro{max-width:52%}.intro h1{font-size:29px;margin:5px 0}.intro p{font-size:14px;line-height:1.5}.intro .primary{font-size:14px;padding:10px 14px;margin-top:13px}.eyebrow{font-size:12px;gap:5px}.eyebrow svg{width:17px}.land{right:-92px}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e0f4e4 11%,#e0f4e4ca 37%,transparent 60%);z-index:-1}.cards{grid-template-columns:1fr}.course{display:flex;align-items:stretch;position:relative;justify-content:start;gap:0}.course .cover{height:auto;min-height:115px;width:34%;flex:none}.course .cover svg{position:absolute;width:100%}.coursebody{flex:1;padding:15px}.course strong{margin:2px 0 6px}.start{position:absolute;right:16px;top:40%;padding:0;font-size:0;gap:0}.course .track{margin:9px 0 0}.tutor{gap:15px}.panel,.strip{padding:17px}.reading .cover{margin:-17px -17px 14px}.labteaser{margin-top:13px;padding:15px;gap:11px}.heading h1,h1{font-size:26px}.heading p,p{font-size:15px}.rowtitle{margin:0 0 14px}.dashboard{margin-top:22px}h2{font-size:20px}.choices{gap:8px}.choices button{gap:10px;padding:13px}.metrics{gap:8px}.metrics .panel{padding:15px 12px}.metrics h2{font-size:23px}.strip b{font-size:14px}.primary,.secondary,.upload{font-size:14px;padding:11px 14px;gap:7px}.test .row{gap:5px}.test .row b{font-size:14px}.row .link{font-size:13px}.steps .primary{width:100%}.profile b{display:none}.brand{font-size:20px}.brand svg{width:30px}.tools{gap:4px}.tools .icon{width:32px}.tools .lang{font-size:13px;gap:3px}.profile{padding-left:9px;margin-left:3px}.avatar{width:33px;height:33px}nav button{font-size:13px;padding:0 3px;gap:4px}nav button svg{width:16px}.main{padding-top:14px}footer{flex-wrap:wrap}
+}
+@media(max-width:520px){
+ .intro{padding-left:5%;max-width:54%}.hero{height:204px;border-radius:19px}.land{height:84%;top:auto;bottom:0;right:calc(22% - 175px)}.hero{background:linear-gradient(#b3e6e2 18%,#fffddd 72%)}.hero:after{background:linear-gradient(90deg,#e0f4e4 6%,#e0f4e4df 37%,transparent 70%)}.intro h1{font-size:25px}.intro p{font-size:13px}.intro .primary{font-size:13px}.eyebrow{letter-spacing:0;font-size:11px}.labicon{width:34px;height:34px}.coursebody{min-width:0}.course strong{font-size:16px}.course .start{right:12px}.strip{flex-wrap:wrap}nav button svg{display:none}.tiny{font-size:11px}.metrics .panel{padding:12px 8px}.metrics small{font-size:12px}html[lang=en] .eyebrow{display:none}html[lang=en] .intro h1{font-size:22px}html[lang=en] .intro p{font-size:13px}.hero .primary{gap:6px}nav{height:46px}.header{padding-top:8px}.primary,.secondary,.upload{padding-inline:12px}
+}
+nav button{align-self:stretch}
+@media(max-width:930px){nav button{align-self:stretch}}
+html[lang=en] .intro{max-width:48%}
+@media(max-width:520px){html[lang=en] .intro{max-width:53%}}
+
+/* Hands-on lessons and teacher materials */
+.notice,.revise{background:#fff3d9;color:#7d4a15;border-color:#f2dfbd}
+.notice{margin-bottom:12px;padding:15px 18px;border-radius:14px;line-height:1.6}
+.revise .labicon{background:#ffe3aa;color:#8a4f12}
+.revise small{color:#805927}
+.resume{width:100%;color:var(--green);text-align:left}
+.lessonicon{width:94px;height:70px;float:right;margin:0 0 5px 16px;display:grid;place-items:center;background:var(--color);border-radius:15px}
+.lessonicon svg{width:100%}
+.reading .label{margin:0}
+.reading h1{font-size:29px;margin-bottom:10px}
+.sandbox{clear:both;border:1px solid var(--color);border-radius:17px;padding:16px 20px;background:linear-gradient(150deg,color-mix(in srgb,var(--color) 48%,white),white 86%)}
+.sandbox b,.challenge,.sandbox label span,.classSkill{display:flex;align-items:center;gap:8px}
+.sandbox label span,.challenge{justify-content:space-between}
+.experiment{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:20px}
+.experiment label{display:block;margin:16px 0;font-size:14px}
+.experiment input{width:100%;margin:6px 0 0;padding:0;accent-color:var(--green);cursor:pointer}
+.experiment strong,.challenge strong,.solved{color:var(--green)}
+#diagram svg{width:100%;margin:auto;max-width:410px}
+.challenge{border-top:1px solid #2039271f;padding-top:14px;font-size:14px;flex-wrap:wrap}
+.challenge strong{font-size:20px;font-variant-numeric:tabular-nums}
+.classSkill{display:grid;grid-template-columns:minmax(110px,22%) 1fr 56px;margin-top:14px;font-size:14px}
+.classSkill>span:last-child{text-align:right}
+.port{border-block:1px solid var(--edge);padding:15px 0;margin-bottom:15px}
+.port p{font-size:14px;margin:8px 0}
+.port .actions{margin:12px 0 0}
+#importStatus{color:#9d4015}
+details{padding-top:15px;margin-top:18px;border-top:1px solid var(--edge)}
+summary{color:var(--green);font-weight:600;cursor:pointer}
+.paperTools{flex-wrap:wrap;margin-bottom:24px}
+.paperTools .actions{margin:0}
+.sheet{max-width:840px;margin:auto;line-height:1.55}
+.exercise{border-top:1px dashed #d4ded5;margin-top:18px;padding-top:18px;break-inside:avoid}
+.exercise div{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+#toast{max-width:94%;width:max-content}
+.panel,.labgrid>*{min-width:0}
+.test .track{margin-bottom:24px}
+.test h2{font-size:21px}
+.test .feedback div{font-size:15px;margin-top:4px}
+.test .primary{scroll-margin-bottom:14px}
+.test .choices{margin:18px 0}
+.choices button:disabled{opacity:1}
+@media(max-width:700px){
+ .experiment{display:block}
+ #diagram svg{max-width:280px}
+ .experiment label{margin:8px 0}
+ .experiment input{height:26px;margin:2px 0 0}
+ .sandbox{padding:14px}
+ .lessonicon{width:70px;height:56px}
+ .reading h1{font-size:23px}
+ .reading blockquote{font-size:15px;padding:14px}
+ .challenge{padding-top:10px}
+ .challenge strong{font-size:17px}
+ .test h2{font-size:18px}
+ .test .track{margin:15px 0 20px}
+ .choices button{min-width:0;font-size:18px;padding:11px 9px}
+ .sheet .row{flex-wrap:wrap}
+ .sheet .exercise div{grid-template-columns:repeat(2,1fr)}
+ .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .metrics small{overflow-wrap:anywhere}
+ .panel .row h2{font-size:18px}
+}
+@media(max-width:360px){
+ .row{flex-wrap:wrap}
+ .tools{gap:1px}
+ .profile{padding-left:4px}
+ .brand{font-size:18px}
+ .intro .primary svg,.eyebrow svg{display:none}
+ .eyebrow{font-size:10px}
+ .choices button{gap:7px}
+ .choices b{padding:4px 7px}
+ .test .row small{white-space:nowrap}
+ .actions .mark{padding-inline:10px}
+ .intro h1{font-size:22px}
+}
+@media print{
+ @page{size:A4;margin:15mm}
+ body:has(.sheet) header,.paperTools,body:has(.sheet) footer,.notice,#toast{display:none!important}
+ :root{background:white;color:black}
+ .wrap.main{padding:0;width:100%}
+ .sheet{padding:0;border:0;box-shadow:none;max-width:none;color:black;font-size:12pt}
+ .sheet .exercise div{grid-template-columns:repeat(4,1fr)}
+ .sheet .exercise{padding:4mm 0 6mm;margin-top:3.5mm}
+ #solutions{break-before:page;margin-top:0}
+}
+
+.worked{max-width:310px;margin:12px auto 0;border-radius:14px;background:#fff}
+.worked svg{width:100%;height:auto}
+#quizPrompt:focus,#hint:focus{outline:none}
+#quizPrompt:focus-visible,#hint:focus-visible{outline:2px solid #438cdd;outline-offset:4px}
+#preferences fieldset{padding:0;margin:20px 0 0;border:0}
+#preferences legend,.learner-name{font-weight:650}
+.learner-name{display:grid;gap:8px;margin-top:18px}
+.topics,.plan-skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:10px 0}
+.topics label,.plan-skills div{background:#f4f8f5;padding:12px;border-radius:10px;display:flex;align-items:center;gap:7px;font-size:15px}
+.topics label{cursor:pointer;border:1px solid var(--edge)}
+.topics label:has(:checked){background:#e2f6e7;color:var(--green);border-color:#56aa84}
+.topics input{width:18px;height:18px;accent-color:var(--green);flex:none}
+.plan-info{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:16px 0 10px;color:var(--green)}
+.plan-skills{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:17px}
+.plan-skills div{justify-content:space-between;flex-wrap:wrap}
+.plan-skills strong{color:var(--green);white-space:nowrap}
+.personal .row{flex-wrap:wrap}
+#preferences .primary{width:100%}
+.profile-prefs{display:flex;gap:6px;align-items:start;flex-direction:column;padding:13px 0}
+@media(max-width:700px){.plan-skills{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-skills div,.topics label{font-size:14px;padding:9px}.plan-skills div{align-items:start;flex-direction:column}}
+@media(max-width:360px){dialog{padding:18px}.topics{gap:6px}.topics label{padding:8px 5px}}
+</style></head>
+<body><svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b3e6e2"/><stop offset=".78" stop-color="#ffffd5"/></linearGradient>
+<linearGradient id="hill" x2=".2" y2="1"><stop stop-color="#b1d974"/><stop offset="1" stop-color="#78bb69"/></linearGradient>
+<linearGradient id="lime" x2="0" y2="1"><stop stop-color="#e2ec8c"/><stop offset="1" stop-color="#a4d565"/></linearGradient>
+<linearGradient id="body" x2=".3" y2="1"><stop stop-color="#fffef2"/><stop offset=".74" stop-color="#fff7d9"/><stop offset="1" stop-color="#e8c787"/></linearGradient>
+<linearGradient id="leaf" x2=".8" y2="1"><stop stop-color="#94d855"/><stop offset="1" stop-color="#259254"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#e0f4e4"/><stop offset=".26" stop-color="#e0f4e4"/><stop offset=".55" stop-color="#e0f4e4" stop-opacity="0"/></linearGradient>
+<path id="cloud" d="M0 30q1-14 18-13 9-26 35-14 9 3 13 13 20-5 26 14Z" fill="#fffef2"/>
+<g id="tree"><path d="M0 0v-50" stroke="#586f44" stroke-width="4"/><path d="M-22-20Q-11-59-3-77q4-8 7 1l21 56Q0-12-22-20" fill="currentColor"/><path d="M0-70L1-16 23-20Z" opacity=".12" fill="#174946"/></g>
+<g id="bush"><path d="M-48 0Q-48-22-24-20Q-7-60 20-23Q45-29 50 0Z" fill="currentColor"/></g>
+<g id="daisy"><path d="M0 0q-4 7-3 16" stroke="#467f40" stroke-width="2"/><path d="M0 0C-12-2-5-11 0-4 6-12 11-1 4 0 13 7 1 10 0 4-5 12-12 1 0 0" fill="#ffffef"/><circle r="2.7" fill="#f4b02f"/></g>
+<g id="spark"><path d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12" fill="currentColor"/></g>
+<g id="seed">
+ <path d="M-2-40Q-1-71 11-80" fill="none" stroke="#257f49" stroke-width="7" stroke-linecap="round"/>
+ <path d="M0-58Q-3-91-46-85Q-41-54 0-58" fill="url(#leaf)" stroke="#338449" stroke-width="2.5"/>
+ <path d="M1-67Q3-105 50-105Q52-69 1-67" fill="url(#leaf)" stroke="#338449" stroke-width="2.5"/>
+ <path d="M-31-78Q-13-75-1-58M2-68Q12-82 36-94" stroke="#2b8850" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <path d="M-66 7C-66-28-38-55-3-55 33-55 66-28 66 8Q65 59 2 60Q-66 58-66 7" fill="url(#body)" stroke="#795a35" stroke-width="3"/>
+ <g fill="#423529"><ellipse cx="-26" cy="2" rx="5.2" ry="7.6"/><ellipse cx="23" cy="2" rx="5.2" ry="7.6"/></g>
+ <path d="M-9 12Q-2 23 6 12" stroke="#593923" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+ <g fill="#ffab86" opacity=".9"><ellipse cx="-41" cy="14" rx="10.5" ry="5.9"/><ellipse cx="38" cy="14" rx="10.5" ry="5.9"/></g>
+</g>
+<symbol id="avatar" viewBox="-84 -108 168 184"><use href="#seed" transform="translate(0 10) scale(1.04)"/></symbol>
+<symbol id="land" viewBox="0 0 1120 284">
+ <path fill="url(#sky)" d="M0 0h1120v284H0z"/>
+ <circle cx="955" cy="78" r="57" fill="#ffefb2" opacity=".58"/><circle cx="955" cy="78" r="45" fill="#ffde7c"/>
+ <g opacity=".9"><use href="#cloud" transform="translate(501 65) scale(.75)"/><use href="#cloud" transform="translate(996 40) scale(1.1)"/><use href="#cloud" transform="translate(826 84) scale(.53)"/><use href="#cloud" transform="translate(320 118) scale(1.4)"/></g>
+ <path d="M180 197Q380 108 486 170Q590 96 663 153Q741 79 826 161Q917 121 958 143Q1052 61 1120 95V284H180" fill="#96cdb3"/>
+ <path d="M328 176Q455 188 501 149Q553 103 617 147T787 180Q919 89 1043 159L1120 122V284H328" fill="#74bb9c"/>
+ <path d="M260 235Q483 108 694 188T1120 137V284H260" fill="#a1cf78"/>
+ <path d="M488 205Q673 102 878 190L1120 176V284H488" fill="#c3de76"/>
+ <g color="#418f68"><use href="#tree" transform="translate(1035 174) scale(.71)"/><use href="#tree" transform="translate(1069 172) scale(1.15)"/><use href="#tree" transform="translate(1103 190) scale(.86)"/><use href="#tree" transform="translate(566 197) scale(.89)"/><use href="#tree" transform="translate(535 201) scale(.6)"/></g>
+ <path d="M452 255Q693 196 940 176Q1073 149 1120 158V284H452" fill="url(#hill)"/>
+ <path d="M265 284Q482 150 691 189T1120 247V284" fill="url(#lime)"/>
+ <path d="M597 282Q546 253 614 232T583 196Q648 213 632 218T625 235Q569 252 678 285" fill="#ffefb4"/>
+ <g color="#318d66"><use href="#bush" x="1014" y="229"/><use href="#bush" x="1077" y="215"/><use href="#bush" x="1120" y="210"/></g>
+ <path d="M747 263Q989 196 1120 209V284H660Z" fill="#89c969"/>
+ <path d="M735 253Q920 211 1056 241L1120 263V284H674Z" fill="#b5dc63"/>
+ <path d="M423 107C487 148 563 83 531 75S515 154 651 59" fill="none" stroke="#479c88" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round"/>
+ <g transform="translate(638 55) rotate(-13)"><path d="M0 1L66-12 34 21 24 11 15 18 13 7Z" fill="#fff" stroke="#569e96" stroke-width="1.5" stroke-linejoin="round"/><path d="M13 7L66-12 22 11 15 18" fill="#8ccac2"/></g>
+ <ellipse cx="824" cy="249" rx="156" ry="17" fill="#679d48" opacity=".43"/>
+ <g transform="translate(731 180) rotate(3)" stroke-linejoin="round" stroke-width="2.8">
+ <path d="M9 34h170v29H9q-17-11 0-29" fill="#ffad54" stroke="#a96134"/>
+ <path d="M36 40h142q-5 8 0 17H36q-10-8 0-17" fill="ivory"/>
+ <path d="M26 1h169l-2 32H26Q10 18 26 1Z" fill="#158c83" stroke="#21605b"/>
+ <path d="M60 7h133q-6 11 0 20H60q-12-9 0-20" fill="ivory"/>
+ <path d="M148 13h16l-1 31-8-7-8 6Z" fill="#ed785a"/>
+ </g>
+ <g transform="translate(816 124) rotate(-5)">
+ <g fill="url(#body)" stroke="#795a35" stroke-width="3"><ellipse cx="2" cy="62" rx="48" ry="34"/><ellipse cx="58" cy="78" rx="18" ry="22" transform="rotate(25 58 78)"/><ellipse cx="-57" cy="78" rx="18" ry="22" transform="rotate(-24 -57 78)"/></g>
+ <use href="#seed"/>
+ <path d="M-61 25Q-22 23 0 39Q25 25 61 25L56 75 1 92-58 72Z" fill="ivory" stroke="#974a31" stroke-width="2.5"/>
+ <path d="M-65 31Q-30 32 0 47Q29 33 65 31L55 81Q21 83 0 94Q-21 82-54 81Z" fill="#fd9557" stroke="#9f4c2e" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M0 47V93Q-22 82-54 81L-65 31Q-30 31 0 47" fill="#ed7146"/><path d="M0 48V91" stroke="#ba542e" stroke-width="3"/>
+ <use href="#spark" x="31" y="60" color="#ffe9aa"/>
+ <g fill="url(#body)" stroke="#795a35" stroke-width="2.8"><ellipse cx="-61" cy="55" rx="12" ry="15" transform="rotate(-30 -61 55)"/><ellipse cx="60" cy="55" rx="12" ry="15" transform="rotate(30 60 55)"/></g>
+ </g>
+ <g color="#fffce4"><use href="#spark" x="726" y="114"/><use href="#spark" x="912" y="125"/><use href="#spark" transform="translate(701 138) scale(.53)"/></g>
+ <g color="#499953"><use href="#bush" x="657" y="304"/><use href="#bush" x="1023" y="308"/></g><use href="#bush" transform="translate(1110 300) scale(2.1)" color="#359366"/>
+ <path d="M966 267q-38-10-36-41 31 9 36 41q-8-56 19-68 6 36-19 68q18-33 39-26-6 22-39 26M548 263q-42-3-48-39 31 0 48 39-26-50-3-66 14 19 3 66 5-43 34-47-2 24-34 47" fill="#419656"/>
+ <use href="#daisy" x="690" y="243"/><use href="#daisy" x="1004" y="234"/><use href="#daisy" x="1041" y="244"/><use href="#daisy" x="573" y="249"/><use href="#daisy" x="645" y="207"/>
+ <path d="M0 0h1120v284H0z" fill="url(#fade)"/>
+</symbol>
+<symbol id="a0" viewBox="0 0 200 128">
+<ellipse cx="102" cy="108" rx="60" ry="7" fill="#ac6d21" opacity=".15"/>
+<g transform="translate(95 65) rotate(-15)" stroke-linejoin="round">
+<path d="M0 0V-46A46 46 0 1 0 46 0Z" fill="#cf7540" transform="translate(0 5)" stroke="#bf6831" stroke-width="3"/>
+<path d="M0 0V-46A46 46 0 1 0 46 0Z" fill="#ffcb57" stroke="#d98731" stroke-width="3"/>
+<path d="M-7-40A40 40 0 1 0 40 5" stroke="#f4a332" fill="none" stroke-width="5"/>
+<g fill="#e86439"><circle cx="-20" cy="-19" r="8"/><circle cx="-18" cy="19" r="8"/><circle cx="21" cy="18" r="8"/></g>
+<path d="M-46 0H0V46" fill="none" stroke="#fff1c8" stroke-width="3"/>
+<path d="M13-6V-52Q54-52 59-6Z" fill="#da7947" stroke="#cb7737" stroke-width="3"/><path d="M13-11V-57Q53-55 59-11Z" fill="#ffcb56" stroke="#de8730" stroke-width="3"/>
+<circle cx="31" cy="-30" r="8" fill="#e55f3d"/>
+<path d="M-7-15q-12-3-6-13 9 2 6 13M9 29q-1-11 9-9 0 9-9 9M-31 16q-5-10 7-9-1 8-7 9M21-35q10-5 2-13-8 4-2 13" fill="#61a360"/>
+</g>
+<g color="#e6a336"><use href="#spark" x="32" y="46"/><use href="#spark" transform="translate(164 78) scale(.7)"/></g>
+</symbol>
+<symbol id="a1" viewBox="0 0 200 128">
+<ellipse cx="100" cy="108" rx="65" ry="6" fill="#397fab" opacity=".12"/>
+<g transform="translate(105 64) rotate(-33)">
+<rect x="-68" y="-18" width="136" height="39" rx="6" fill="#d88e39"/>
+<rect x="-68" y="-21" width="136" height="38" rx="6" fill="#ffce66" stroke="#d88e39" stroke-width="2.5"/>
+<circle cx="-55" cy="3" r="5" fill="#fff6de"/><path d="M-56-20v9m10-9v15m10-15v9m10-9v15m10-15v9m10-9v15m10-15v9m10-9v15m10-15v9m10-9v15m10-15v9m10-9v15" fill="none" stroke="#964f2b" stroke-width="3"/>
+</g>
+<g transform="translate(92 59) rotate(37)" stroke="#285b7e" stroke-width="2.3" stroke-linejoin="round">
+<path d="M-53-11H49L70 0 49 11H-53Z" fill="#ffdfab"/><path d="M-46-11H47V11H-46Z" fill="#50a5eb"/><path d="M-45 3H46v7h-91" fill="#317bb6" stroke="none"/><rect x="-61" y="-11" height="22" width="20" rx="6" fill="#ff8c82"/><path d="M-48-11h11v22h-11Z" fill="#fffbeb"/><path d="M61-4l9 4-9 4Z" fill="#285b7e"/></g>
+<use href="#spark" x="88" y="27" color="#679fcc"/><use href="#spark" x="163" y="75" color="#fff"/>
+</symbol>
+<symbol id="a2" viewBox="0 0 200 128">
+<ellipse cx="102" cy="108" rx="67" ry="7" fill="#7c5cb3" opacity=".13"/>
+<g stroke-linejoin="round" stroke-width="2.5">
+<path d="M43 53L79 33 115 53V92L79 111 43 92Z" fill="#ab92e8" stroke="#7453ae"/><path d="M79 73L114 54V91L79 110Z" fill="#8a6ad2"/><path d="M43 53L79 33 115 53 79 73Z" fill="#dbc7ff" stroke="#7453ae"/>
+<path d="M100 89l24-70 35 67Q133 108 100 89" fill="#ffc053" stroke="#d99042"/><path d="M124 19l-2 77q-12-1-21-7" fill="#ffdb7e"/>
+<circle cx="134" cy="87" r="24" fill="#66c7b1" stroke="#358f81"/><ellipse cx="126" cy="78" rx="8" ry="6" fill="#b7f0d7"/></g>
+<use href="#spark" x="47" y="28" color="#b29be8"/><use href="#spark" x="156" y="35" color="#fff"/>
+</symbol>
+<symbol id="sample" viewBox="0 0 720 440">
+<rect width="720" height="440" fill="#f0dfc6"/>
+<path d="M0 90H720M0 225H720M0 350H720" stroke="#e8d4b6" stroke-width="3"/>
+<g transform="translate(340 32)"><rect width="300" height="380" rx="10" y="5" fill="#7c684e" opacity=".3"/><rect width="300" height="376" rx="10" fill="#206158"/><rect width="296" height="370" x="2" y="3" rx="9" fill="#fffbee"/><rect width="300" height="364" rx="9" fill="#479383"/><path d="M18 0v364" stroke="#226d60" stroke-width="9"/><rect x="70" y="73" width="171" height="97" rx="6" fill="#fff6d9"/><path d="M91 116h132m-132 25h132" stroke="#abcdba" stroke-width="3"/><use href="#seed" transform="translate(160 268) scale(.48)"/></g>
+<rect x="86" y="190" width="160" height="102" rx="8" fill="#cf9661"/><rect x="86" y="190" width="160" height="98" rx="8" fill="#fffbee"/>
+<text x="166" y="250" font-size="26" fill="#95541e" text-anchor="middle" font-weight="700">8 cm</text>
+</symbol>
+</defs></svg>
+<header id="top"></header><main id="root"></main><dialog id="dialog"></dialog><div id="toast" role="status"></div>
+<script>const themes={sport:['运动','Sports'], space:['太空','Space'], nature:['自然','Nature'], art:['美术','Art']};
+
+function interestPrompt(theme, code, values) {
+  if (!Object.prototype.hasOwnProperty.call(themes, theme) || !Array.isArray(values)) return '';
+  const data = {
+    sport: {
+      c0: ['操场上有', '个', '标志桶', '橙色', 'on the field', 'cone', 'orange'],
+      c1: ['运动展示板', '展示板', '格', '足球照片', '篮球照片', 'A sports board', 'board', 'section', 'Soccer photos', 'basketball photos'],
+      c2: ['运动场的终点彩带', 'The finish-line tape'],
+      c3: ['奖牌丝带', '条', 'A medal ribbon'],
+      c4: ['记分卡', 'score card'],
+      c5: ['热身区', 'warm-up zone']
+    },
+    space: {
+      c0: ['桌上有', '张', '星星贴纸', '金色', 'on the desk', 'star sticker', 'gold'],
+      c1: ['太空海报', '海报', '格', '火箭图', '卫星图', 'A space poster', 'poster', 'square', 'Rocket pictures', 'satellite pictures'],
+      c2: ['教室里的太空横幅', 'A space banner in the classroom'],
+      c3: ['火箭纸模型', '个', 'A paper rocket model'],
+      c4: ['星图卡', 'star-chart card'],
+      c5: ['太空展区', 'space exhibit']
+    },
+    nature: {
+      c0: ['花园里有', '朵', '郁金香', '红色', 'in the garden', 'tulip', 'red'],
+      c1: ['花圃', '花圃', '块', '向日葵', '雏菊', 'A garden bed', 'garden bed', 'plot', 'Sunflowers', 'daisies'],
+      c2: ['花园里的藤蔓', 'A vine in the garden'],
+      c3: ['树叶', '片', 'A leaf'],
+      c4: ['标本卡', 'specimen card'],
+      c5: ['花坛', 'flowerbed']
+    },
+    art: {
+      c0: ['笔筒里有', '支', '水彩笔', '蓝色', 'in the cup', 'marker', 'blue'],
+      c1: ['画展墙板', '墙板', '格', '水彩画', '素描画', 'An art board', 'board', 'panel', 'Watercolors', 'sketches'],
+      c2: ['美术课的彩绘长卷', 'A painted paper scroll'],
+      c3: ['彩色纸条', '条', 'A colored paper strip'],
+      c4: ['速写纸', 'sketch sheet'],
+      c5: ['彩绘墙', 'mural wall']
+    }
+  };
+  const d = data[theme];
+  const [a, b, c] = values;
+  const p = (n, s) => `${n} ${+n === 1 ? s : s + 's'}`;
+  const be = n => (+n === 1 ? 'is' : 'are');
+  const k = typeof code === 'number' ? code : (typeof code === 'string' && /^[0-5]$/.test(code) ? +code : -1);
+  if (k === 0) {
+    const [zLoc, zU, zObj, zClr, eLoc, eObj, eClr] = d.c0;
+    return t(
+      `${zLoc} ${a} ${zU}${zObj}，其中 ${b} ${zU}是${zClr}的。${zClr}${zObj}占全部的几分之几？`,
+      `There ${be(a)} ${p(a, eObj)} ${eLoc}, and ${b} ${be(b)} ${eClr}. What fraction of the ${eObj}s are ${eClr}?`
+    );
+  }
+  if (k === 1) {
+    const [zFull, zShort, zU, zG1, zG2, eFull, eShort, eU, eG1, eG2] = d.c1;
+    return t(
+      `${zFull}平均分成 ${a} ${zU}，${zG1}占 ${b} ${zU}，${zG2}占 ${c} ${zU}。${zG1}和${zG2}一共占${zShort}的几分之几？`,
+      `${eFull} is divided into ${p(a, 'equal ' + eU)}. ${eG1} fill ${p(b, eU)} and ${eG2} fill ${p(c, eU)}. What fraction of the ${eShort} do they fill altogether?`
+    );
+  }
+  if (k === 2) {
+    const [zObj, eObj] = d.c2;
+    return t(
+      `${zObj}长 ${a} 米 ${b} 厘米，合多少厘米？`,
+      `${eObj} is ${p(a, 'meter')} and ${p(b, 'centimeter')} long. How many centimeters is that?`
+    );
+  }
+  if (k === 3) {
+    const [zObj, zU, eObj] = d.c3;
+    return t(
+      `把${zObj}放在直尺上，左端对齐 ${a} 厘米，右端对齐 ${b} 厘米。这${zU}${zObj}长多少厘米？`,
+      `${eObj} lies along a ruler from ${a} cm to ${b} cm. How long is it in cm?`
+    );
+  }
+  if (k === 4) {
+    const [zObj, eObj] = d.c4;
+    return t(
+      `长方形${zObj}长 ${a} 厘米、宽 ${b} 厘米，它的面积是多少 cm²？`,
+      `A rectangular ${eObj} measures ${a} cm by ${b} cm. What is its area in cm²?`
+    );
+  }
+  if (k === 5) {
+    const [zObj, eObj] = d.c5;
+    return t(
+      `长方形${zObj}的面积是 ${a} 平方米，其中一条边长 ${b} 米，另一条边长多少米？`,
+      `A rectangular ${eObj} has an area of ${p(a, 'square meter')}. One side is ${p(b, 'meter')} long. How many meters long is the other side?`
+    );
+  }
+  return '';
+}
+
+// Keep the original storage key so profiles from the first version are preserved.
+// Saved questions contain a numeric seed and option index, never HTML or uploaded photos.
+const storageKey='lightseed-math-v1';
+const learner=(name='')=>({name,interests:[],goal:0,log:[],labs:[],done:false,draft:null});
+const validTheme=id=>typeof id==='string'&&Object.prototype.hasOwnProperty.call(themes,id);
+const storyOf=r=>validTheme(r.theme)?{theme:r.theme}:{};
+const integer=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
+const validSpec=s=>Array.isArray(s)&&s.length===3&&integer(s[0],0,5)&&integer(s[1],1,4294967295)&&integer(s[2],0,1);
+function validDraft(d) {
+ if(!d)return null;
+ if(!integer(d.unit,-2,2)||!Array.isArray(d.list)||!d.list.length||d.list.length>6||
+    !d.list.every(c=>integer(c,0,5))||!Array.isArray(d.rows)||!d.rows.length||d.rows.length>d.list.length)
+   throw Error('Bad practice');
+ const rows=d.rows.map((r,i)=>{
+   if(!validSpec(r.spec)||r.spec[0]!==d.list[i]||!integer(r.pick,i===d.rows.length-1?-1:0,3))
+     throw Error('Bad response');
+   return {spec:r.spec,pick:r.pick,hint:r.hint===true,...storyOf(r)};
+ });
+ return {unit:d.unit,list:d.list,rows};
+}
+function validateProfile(x,checkAnswers=false){
+ if(typeof x.name!=='string'||x.name.length>10||!Array.isArray(x.log)||!Array.isArray(x.labs))
+   throw Error('Bad learner');
+ const at=v=>{if(!integer(v,0,8640000000000000))throw Error('Bad date');return v};
+ const log=x.log.map(r=>{
+   if(!integer(r.i,0,2)||typeof r.ok!=='boolean')throw Error('Bad result');
+   const row={i:r.i,ok:r.ok,at:at(r.at)};
+   if(r.spec!=null){
+     if(!validSpec(r.spec)||Math.floor(r.spec[0]/2)!==r.i||!integer(r.pick,0,3))throw Error('Bad item');
+     Object.assign(row,{spec:r.spec,pick:r.pick,hint:r.hint===true,...storyOf(r)});
+     if(checkAnswers){
+       const q=restoreQuestion(row);
+       if(row.ok!==(q.pick===q.ans))throw Error('Inconsistent answer');
+     }
+   }
+   return row;
+ });
+ const labs=x.labs.map(l=>{
+   if(!['string','number'].includes(typeof l.cm)||!(Number(l.cm)>=.1&&Number.isFinite(Number(l.cm))))throw Error('Bad measurement');
+   return {cm:Number(l.cm).toFixed(1),at:at(l.at),demo:l.demo===true,checked:l.checked===true};
+ });
+ const interests=Array.isArray(x.interests)?[...new Set(x.interests.filter(validTheme))]:[];
+ const goal=[4,6,10].includes(x.goal)?x.goal:0;
+ return {name:x.name,log,labs,interests,goal,done:x.done===true,draft:validDraft(x.draft)};
+}
+function loadProfiles(raw){
+ const d=JSON.parse(raw);
+ if(!Array.isArray(d.profiles)||!integer(d.current,0,d.profiles.length-1))throw Error('Bad data');
+ return {lang:d.lang===1?1:0,current:d.current,profiles:d.profiles.map(x=>validateProfile(x))};
+}
+let canStore=true,storageIssue='',lastSaved=null,data;
+try {
+ lastSaved=localStorage.getItem(storageKey);
+ if(lastSaved!==null)data=loadProfiles(lastSaved);
+}catch{
+ canStore=false;storageIssue=lastSaved===null?'unavailable':'invalid';
+}
+data ||= {lang:0,current:0,profiles:[learner()]};
+let en=data.lang;
+function save(){
+ if(storageIssue==='invalid'||storageIssue==='conflict')return false;
+ try{
+   if(localStorage.getItem(storageKey)!==lastSaved){
+     storageIssue='conflict';canStore=false;return false;
+   }
+   const next=JSON.stringify(data);
+   localStorage.setItem(storageKey,next);
+   lastSaved=next;canStore=true;storageIssue='';return true;
+ }catch{storageIssue='unavailable';canStore=false;return false}
+}
+function storageNotice(){
+ if(canStore)return '';
+ const reason=storageIssue==='conflict'?t('其他页面已更新学习记录。请备份本页档案后刷新。','Progress changed in another tab. Back up this profile and reload.'):
+   storageIssue==='invalid'?t('旧档案无法读取，已保留原数据。','Could not read the stored profiles. Original data preserved.'):
+   t('浏览器存储不可用或已满。','Storage is unavailable or full.');
+ return `<aside role="alert" class="notice">${reason} ${t('当前更改仅临时保留在本页。','New changes are temporary.')} ${btn(t('备份档案','Back up'),'backup()','link')}</aside>`;
+}
+function backup(){
+ const a=document.createElement('a');
+ const file=JSON.stringify({app:'LightSeed',version:2,profile:p()});
+ a.href=URL.createObjectURL(new Blob([file],{type:'application/json'}));
+ a.download='LightSeed-'+new Date().toISOString().slice(0,10)+'.json';
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+function nameTaken(name){
+ return data.profiles.some(y=>y.name?y.name===name:['小禾','Mia'].includes(name));
+}
+function readBackup(text){
+ const file=JSON.parse(text);
+ if(file.app!=='LightSeed'||file.version!==2)throw Error('Unsupported file');
+ const x=validateProfile(file.profile,true);
+ const orig=x.name||t('小禾','Mia');
+ let name=orig,n=1;
+ while(nameTaken(name)){
+   const end='·'+(++n);
+   name=orig.slice(0,10-end.length)+end;
+ }
+ x.name=name;
+ return x;
+}
+async function importProfile(input){
+ const file=input.files[0],msg=$('importStatus');
+ if(!file)return;
+ try{
+   if(file.size>5*1024*1024)throw Error('Too big');
+   const x=readBackup(await file.text());
+   if(!input.isConnected||!$('dialog').open)return;
+   if(!confirm(t('作为新档案导入「'+x.name+'」？原档案将保留。','Import '+x.name+' as a new learner? Existing profiles will be kept.')))return;
+   const previous=data.current;
+   data.current=data.profiles.push(x)-1;
+   if(!save()){
+     // Roll back before offering an explicitly temporary session.
+     data.profiles.pop();data.current=previous;
+     render();
+     const reason=storageIssue==='conflict'?t('其他页面已更新记录。','Another tab changed the records.'):
+       t('无法保存到本机，请保留原备份。','Cannot save on this device. Keep the original backup.');
+     if(!confirm(reason+t('仅在当前页面临时导入吗？取消将保留原档案。',' Import only for this session? Cancel to keep the current profiles.'))){
+       msg.textContent=reason+t(' 未导入。',' Import cancelled.');return;
+     }
+     data.current=data.profiles.push(x)-1;
+   }
+   choose(data.current,'home',false);
+ }catch{msg.textContent=t('无法导入，请选择不超过 5 MB 的微光学堂档案。','Choose a valid LightSeed profile up to 5 MB.')}
+ finally{input.value=''}
+}
+
+'use strict';
+const $ = id=>document.getElementById(id);
+const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const t=(zh,eng)=>en?eng:zh;
+const p=()=>data.profiles[data.current];
+function who(x=p()){
+ if(x.name)return esc(x.name);
+ const label=t('小禾','Mia');
+ return data.profiles.some(y=>y.name===label)?label+t('（默认）',' (default)'):label;
+}
+const units=()=>[
+ {title:t('认识分数','Fractions'),tag:t('数与运算','Numbers'),
+ lead:t('把一张饼平均切成 4 块，取出 3 块，就是整张饼的 3/4。','Cut a pie into 4 equal slices. Take 3 slices and you have 3/4 of the pie.'),
+ rule:t('分母表示平均分了几份，分子表示取了几份。','The denominator counts all equal parts. The numerator counts the parts taken.'),
+ tip:t('比较同分母分数时，分子越大，分数越大。','With equal denominators, the larger numerator means the larger fraction.')},
+ {title:t('长度与单位','Length & units'),tag:t('生活测量','Measurement'),
+ lead:t('一条彩带长 2 米 5 厘米。2 米等于 200 厘米，再加 5 厘米，得到 205 厘米。','A ribbon measures 2 m and 5 cm. That is 200 cm plus 5 cm, or 205 cm.'),
+ rule:t('1 米 = 100 厘米，1 厘米 = 10 毫米。','1 m = 100 cm and 1 cm = 10 mm.'),
+ tip:t('大单位换成小单位用乘法。读尺子时用终点刻度减去起点刻度。','Multiply to convert to smaller units. On a ruler, subtract the starting mark from the ending mark.')},
+ {title:t('长方形面积','Rectangle area'),tag:t('图形与几何','Geometry'),
+ lead:t('每排摆 5 个边长 1 厘米的小方格，一共摆 3 排。数一数，5 × 3 = 15 个，所以面积是 15 平方厘米。','Arrange 3 rows of 5 one-centimeter squares. There are 5 × 3 = 15 squares, so the area is 15 cm².'),
+ rule:t('长方形面积 = 长 × 宽。周长 = (长 + 宽) × 2。','Area = length × width. Perimeter = 2 × (length + width).'),
+ tip:t('面积表示铺满内部需要多少小方格，用平方单位。周长是围一圈的长度。','Area counts the squares inside. Perimeter measures the distance around the edges.')}
+];
+// One Bayesian knowledge tracing state per skill. Feedback follows each answer.
+function update(prior,correct,hinted=false) {
+ const guess=.25,slip=.1,learn=.1;
+ const a=prior*(correct?1-slip:slip), b=(1-prior)*(correct?guess:1-guess);
+ // A correct answer with a hint is a learning opportunity, not independent evidence.
+ // Demo policy: hints alone cannot cross the difficulty threshold. Keep
+ // uncertainty even after long streaks so mistakes can still move the estimate.
+ if(hinted&&correct)return Math.max(prior,Math.min(.60,prior+(1-prior)*learn));
+ const post=a/(a+b);
+ return Math.min(.95,post+(1-post)*learn);
+}
+// A learner's answer log is append-only. Import and reset allocate a new array.
+const summaries=new WeakMap();
+function summary(x=p()){
+ const rows=x.log;
+ let state=summaries.get(rows);
+ if(!state||state.n>rows.length){
+   state={n:0,hits:0,units:[0,1,2].map(i=>({i,n:0,hits:0,prob:.32,pct:0})),open:new Map(),misses:[],
+     skills:Array.from({length:6},()=>({prob:.32,independent:0,n:0,hits:0}))};
+   summaries.set(rows,state);
+ }
+ while(state.n<rows.length){
+   const r=rows[state.n++],u=state.units[r.i];
+   u.n++;u.prob=update(u.prob,r.ok,r.hint);u.pct=Math.round(u.prob*100);
+   if(r.ok){state.hits++;u.hits++}
+   if(!r.spec)continue;
+   const code=r.spec[0],prior=state.open.get(code),skill=state.skills[code];
+   skill.n++;if(r.ok)skill.hits++;
+   skill.prob=update(skill.prob,r.ok,r.hint);
+   if(!r.ok)skill.independent=0;
+   else if(!r.hint)skill.independent++;
+   if(!r.ok){
+     state.open.set(code,{row:r,code,hits:0});
+     state.misses.unshift(r);if(state.misses.length>20)state.misses.pop();
+   }else if(!r.hint&&prior&&++prior.hits>=2)state.open.delete(code);
+ }
+ return state;
+}
+function advanced(code,x=p()){
+ const s=summary(x).skills[code];
+ return s.independent>=2&&s.prob>.65;
+}
+function stats(x=p()){return summary(x).units}
+function weakest(x=p()){
+ const active=new Set(reviewQueue(x).map(item=>item.row.i));
+ return [...stats(x)].sort((a,b)=>Number(active.has(b.i))-Number(active.has(a.i))||a.prob-b.prob||a.n-b.n)[0].i
+}
+function score(x=p()){return x.log.length?Math.round(100*summary(x).hits/x.log.length)+'%':'—'}
+const rand=(m,n)=>m+Math.floor(Math.random()*(n-m+1));
+function shuffle(a,randomInt=rand){
+ for(let i=a.length-1;i>0;i--){let j=randomInt(0,i);[a[i],a[j]]=[a[j],a[i]]}
+ return a;
+}
+// Seeded generator v1. Preserve the draw order for portable, bilingual review.
+function question(i,k,level,seed=rand(1,4294967295)){
+ const spec=[i*2+k%2,seed,Number(!!level)];
+ function next(m,n){
+   seed=(Math.imul(1664525,seed)+1013904223)>>>0;
+   return m+Math.floor((seed/4294967296)*(n-m+1));
+ }
+ let a=next(3,level?10:6),b=next(1,a-1),v=next(2,8),z=next(2,9),phase=k%2;
+ let prompt,ans,why,alts,values;
+ const m=level?a+6:a;
+ if(i===0){
+  if(!phase){
+   prompt=t(`把一个苹果平均切成 ${a} 份，取了 ${b} 份。取了整个苹果的几分之几？`,`An apple is cut into ${a} equal pieces. You take ${b} of them. What fraction is that?`);
+   ans=b+'/'+a;alts=[a+'/'+b,b+'/'+(a+1),(b+1)+'/'+a];
+   why=t(`总数是 ${a}，放在分母。选中的数量是 ${b}，放在分子。`,`There are ${a} parts in all. Put the selected count, ${b}, over ${a}.`);
+  }else{
+   let x=next(1,a-1), y=next(1,a-x);
+   prompt=t(`一张饼平均分成 ${a} 份，小林拿走 ${x} 份，阿雨拿走 ${y} 份。两人共拿走几分之几？`,`A pie has ${a} equal slices. Lee takes ${x} and Jo takes ${y}. What fraction did they take together?`);
+   if(spec[1]%3===1)prompt=t(`把纸带平均分成 ${a} 段，先涂红 ${x} 段，再将另外 ${y} 段涂蓝。涂色部分占几分之几？`,`A strip has ${a} equal sections. Color ${x} red and ${y} others blue. What fraction is colored?`);
+   if(spec[1]%3===2)prompt=t(`读物共 ${a} 页，昨天读 ${x} 页，今天接着读 ${y} 页。已经读了全书的几分之几？`,`A booklet has ${a} pages. You read ${x} yesterday and ${y} more today. What fraction have you read?`);
+   values=[a,x,y];
+   ans=(x+y)+'/'+a;alts=[x+'/'+a,(x+y)+'/'+(a+1),(x+y)+'/'+(a+2)];
+   if(x*2===a*y)alts[2]='0/'+a;
+   why=t('每份大小不变，分母不变，只把取走的份数相加。','Add the numerators. The parts have the same size, so keep the denominator.')+` ${x} + ${y} = ${x+y}. ${x}/${a} + ${y}/${a} = ${ans}.`;
+  }
+ }else{
+  if(i===1){
+   if(!phase){
+    prompt=t(`${a} 米 ${v} 厘米等于多少厘米？`,`How many centimeters are in ${a} m and ${v} cm?`);
+    ans=a*100+v;why=`${a} × 100 + ${v} = ${ans} cm`;alts=[a*10+v,a+v,a*100+v*10];
+   }else{
+    prompt=t(`铅笔左端对准 ${v} 厘米，右端对准 ${v+a} 厘米。它长多少厘米？`,`A pencil runs from the ${v} cm mark to ${v+a} cm. How long is it in cm?`);
+    ans=a;why=`${v+a} − ${v} = ${a} cm`;alts=[a+v,a+2*v,a+1];
+   }
+  }else{
+
+   if(!phase){
+    prompt=t(`一张长方形卡片长 ${m} 厘米，宽 ${b} 厘米。面积是多少平方厘米？`,`A card is ${m} cm long and ${b} cm wide. What is its area in cm²?`);
+    ans=m*b;alts=[m+b,2*(m+b),m*b+b];why=`${m} × ${b} = ${ans} cm²`;
+   }else{
+    prompt=t(`长方形菜地面积为 ${m*z} 平方米，一条边长 ${z} 米，另一条边长多少米？`,`A garden has an area of ${m*z} m². One side is ${z} m. Find the other side in meters.`);
+    ans=m;alts=[m*z-z,m*z+z,m+z];why=`${m*z} ÷ ${z} = ${m} m`;
+   }
+  }
+  for(let j=1;new Set([ans,...alts]).size<4;j++)alts.push(ans+j);
+  ans=String(ans);alts=alts.map(String);
+ }
+ // Context only changes the story. Keep the numerical facts and their order identical.
+ const variants=[
+  ()=>[
+   t(`书架上有 ${a} 本书，其中 ${b} 本是故事书。故事书占这些书的几分之几？`,`A shelf holds ${a} books, including ${b} ${b===1?"storybook":"storybooks"}. What fraction are storybooks?`),
+   t(`一条纸带平均分成 ${a} 段，涂绿 ${b} 段。绿色部分占整条纸带的几分之几？`,`A strip has ${a} equal sections. You color ${b} of them green. What fraction is green?`)
+  ],
+  null,
+  ()=>[
+   t(`教室要用 ${a} 米 ${v} 厘米的彩带。要剪多少厘米？`,`The class needs ${a} m and ${v} cm of ribbon. How many centimeters should you cut?`),
+   t(`绳子长 ${a} 米，又接上 ${v} 厘米。一共长多少厘米？`,`A rope is ${a} m long. Add ${v} cm. What is the new length in centimeters?`)
+  ],
+  ()=>[
+   t(`橡皮的两端分别对准 ${v} 和 ${v+a} 厘米刻度。橡皮长多少厘米？`,`An eraser starts at ${v} cm and ends at ${v+a} cm on a ruler. Find its length in cm.`),
+   t(`在尺子上从 ${v} 厘米处画到 ${v+a} 厘米处。这条线段长多少厘米？`,`A line goes from ${v} cm to ${v+a} cm on a ruler. How long is the line in cm?`)
+  ],
+  ()=>[
+   t(`长方形贴纸长 ${m} 厘米，宽 ${b} 厘米。它的面积是多少平方厘米？`,`A sticker measures ${m} cm by ${b} cm. What area does it cover in cm²?`),
+   t(`长方形纸片长 ${m} 厘米，宽 ${b} 厘米。用面积为一平方厘米的方格铺满它，需要多少个？`,`A piece of paper is ${m} cm long and ${b} cm wide. How many square centimeters cover it?`)
+  ],
+  ()=>[
+   t(`长方形教室占地 ${m*z} 平方米，一条边为 ${z} 米。另一条边是多少米？`,`A rectangular classroom covers ${m*z} m² and one side is ${z} m. Find the other side in meters.`),
+   t(`一块长方形草坪面积有 ${m*z} 平方米，其中一边为 ${z} 米。另一条边是多少米？`,`A rectangular lawn has an area of ${m*z} m² and one side measures ${z} m. How long is the other side in meters?`)
+  ]
+ ];
+ const story=spec[1]%3;
+ if(story&&spec[0]!==1)prompt=variants[spec[0]]()[story-1];
+ values ||= [[a,b],null,[a,v],[v,v+a],[m,b],[m*z,z]][spec[0]];
+ return {i,spec,values,prompt,ans,why,choices:shuffle([...new Set([ans,...alts])].slice(0,4),next)};
+}
+
+// Only store preset identifiers. Report dates follow the device's local calendar.
+function topicLabels(x){
+ return x.interests.map(id=>t(...themes[id])).join(t('、',', '))||t('通用题目','General practice');
+}
+function dailyProgress(x,now=new Date()){
+ const day=new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime();
+ const end=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1).getTime();
+ let n=0;
+ for(const row of x.log)if(row.at>=day&&row.at<end)n++;
+ return n;
+}
+function goalText(x){
+ if(!x.goal)return t('未设每日目标','No daily goal');
+ const count=dailyProgress(x);
+ return t('今日 ','Today ')+count+' / '+x.goal+t(' 题',' questions')+(count>=x.goal?' ✓':'');
+}
+function editProfile(){
+ const x=p();
+ openBox(t('兴趣与目标','Interests & goals'),`<form id="preferences" onsubmit="saveProfile(event)">
+ <label class="learner-name">${t('学习昵称','Nickname')}<input id="editName" maxlength="10" value="${esc(x.name)}" placeholder="${who(x)}" ${x.name?'required':''} oninput="this.setCustomValidity('')"></label>
+ <fieldset><legend>${t('我感兴趣的主题','My interests')}</legend>
+ <div class="topics">${Object.entries(themes).map(([id,labels])=>`<label><input type="checkbox" name="interest" value="${id}" ${x.interests.includes(id)?'checked':''}>${t(...labels)}</label>`).join('')}</div>
+ <small>${t('可以多选。新题会融入这些主题，原有错题和答题记录保持不变。','Pick any topics for new questions. Previous questions and answers stay the same.')}</small></fieldset>
+ <fieldset><legend>${t('每天练几题？','Daily practice goal')}</legend>
+ <div class="topics">${[0,4,6,10].map(n=>`<label><input type="radio" name="goal" value="${n}" ${x.goal===n?'checked':''}>${n?n+t(' 题',' questions'):t('不设目标','None')}</label>`).join('')}</div></fieldset>
+ <p class="muted">${t('同一浏览器里的其他人能看到档案，请用昵称。','Profiles are visible to others in this browser. Use a nickname.')}</p>
+ <button class="primary">${t('保存档案','Save profile')}</button></form>`);
+}
+function saveProfile(e){
+ e.preventDefault();
+ const input=$('editName'),name=input.value.trim(),x=p();
+ if((x.name&&!name)||(name!==x.name&&nameTaken(name))){
+   input.setCustomValidity(t('请换一个昵称','Choose another nickname'));input.reportValidity();return;
+ }
+ const values=new FormData(e.currentTarget);
+ x.name=name;x.interests=values.getAll('interest');x.goal=Number(values.get('goal'));
+ const persisted=save();
+ closeBox();render();
+ toast(persisted?t('已保存，新题将使用你的兴趣主题','Saved. New questions will use your interests.'):t('本次修改仅临时保留','Changes are temporary'));
+}
+function learnerSummary(x){
+ return `<section class="panel personal"><div class="row"><h2>${t('我的学习计划','My learning plan')}</h2>
+ ${btn(t('兴趣与目标','Interests & goals'),'editProfile()','link')}</div>
+ <div class="plan-info"><b>${topicLabels(x)}</b><span>${goalText(x)}</span></div>
+ ${x.goal?`<div class="track"><span style="width:${Math.min(100,100*dailyProgress(x)/x.goal)}%"></span></div>`:''}
+ <div class="plan-skills">${summary(x).skills.map((s,i)=>`<div>${skillName(i)}<strong>${s.n?s.hits+' / '+s.n:'—'}</strong></div>`).join('')}</div>
+ <small>${t('按题型显示答对题数 / 已答题数，横线表示尚未记录。','Each skill shows correct answers / attempts. A dash means no attempts yet.')}</small></section>`;
+}
+
+// Six subskills share three broader BKT states. The review queue prioritizes
+// specific errors; a skill leaves the queue after two independent successes.
+function skillName(code){
+ return [t('读懂分数','Reading fractions'),t('同分母相加','Adding fractions'),
+ t('米与厘米','Meters to cm'),t('读尺子','Reading a ruler'),
+ t('求面积','Finding area'),t('已知面积求边长','Finding a side')][code];
+}
+function clue(code){
+ return [
+ t('先数平均分成了几份，把这个数写在分母。再数取了几份。','Count all equal pieces for the denominator. Then count the pieces taken.'),
+ t('每一份的大小变了吗？只把两次选中的份数相加。','All parts are equal. Add the two selected counts.'),
+ t('先把米数乘以 100，再加上剩下的厘米数。','Multiply the meters by 100, then add the extra centimeters.'),
+ t('看清左端刻度。用右端的读数减去左端的读数。','Check where the object starts. Subtract the left reading from the right reading.'),
+ t('想象每一排的小方格，再数有几排。长乘宽得到面积。','Count squares in a row, then count the rows. Multiply length by width.'),
+ t('两条边的长度相乘就是面积，试试用面积除以已知的边长。','The sides multiply to the area. Divide the area by the known side.')
+ ][code];
+}
+function restoreQuestion(row){
+ const [code,seed,level]=row.spec;
+ const q=question(Math.floor(code/2),code%2,level,seed);
+ if(validTheme(row.theme))q.prompt=interestPrompt(row.theme,code,q.values)||q.prompt;
+ q.pick=q.choices[row.pick];q.hint=row.hint;
+ return q;
+}
+function reviewQueue(x=p()){
+ return [...summary(x).open.values()].sort((a,b)=>a.hits-b.hits||a.row.at-b.row.at);
+}
+const facts=q=>q.spec[0]+'|'+q.values.join(',');
+function freshRow(code,level,avoid){
+ let q;
+ for(let tries=0;tries<64;tries++){
+   q=question(Math.floor(code/2),code%2,level);
+   if(!avoid.has(facts(q)))break;
+ }
+ avoid.add(facts(q));
+ const topics=p().interests;
+ const row={spec:q.spec,pick:-1,hint:false};
+ if(topics.length)row.theme=topics[q.spec[1]%topics.length];
+ return row;
+}
+function nextRow(d){
+ const code=d.list[d.rows.length];
+ const previous=[],log=p().log;
+ for(let i=log.length-1;i>=0&&previous.length<3;i--)if(log[i].spec?.[0]===code)previous.push(log[i]);
+ const avoid=new Set([...previous,...d.rows].map(r=>facts(restoreQuestion(r))));
+ d.rows.push(freshRow(code,advanced(code),avoid));
+}
+function practiceTitle(d){
+ return d.unit===-2?t('错题巩固','Review practice'):d.unit===-1?t('学情小测','Quick quiz'):units()[d.unit].title;
+}
+function resumeText(d){
+ return t('继续','Resume ')+practiceTitle(d)+' · '+d.rows.length+' / '+d.list.length;
+}
+function start(unit,codes){
+ const old=p().draft;
+ if(old){
+   if(old.unit===unit&&(!codes||(codes.length===old.list.length&&codes.every((c,i)=>old.list[i]===c))))return resume();
+   if(!confirm(t('开始新的练习会替换未完成的练习，已答记录会保留。继续吗？','Replace the unfinished practice? Recorded answers will stay.')))return;
+ }
+ const list=codes||(unit===-1?[0,2,4,1,3,5]:[0,1,0,1].map(k=>unit*2+k));
+ const d=p().draft={unit,list,rows:[]};
+ nextRow(d);save();resume();
+}
+function startReview(code){
+ const items=reviewQueue().filter(r=>code==null||r.code===code).slice(0,3);
+ if(!items.length)return;
+ const codes=items.map(r=>r.code);
+ start(-2,codes.concat(items.filter(r=>!r.hits).map(r=>r.code)));
+}
+function resume(){
+ quiz=p().draft?{...p().draft}:null;
+ if(quiz){go('quiz');$('quizPrompt').focus({preventScroll:true})}
+}
+function showHint(){
+ const row=quiz.rows.at(-1);
+ if(row.pick!==-1||row.hint)return;
+ row.hint=true;save();render();$('hint').focus();
+}
+function quizPage(){
+ const row=quiz.rows.at(-1),q=quiz.q=restoreQuestion(row);
+ const n=quiz.rows.length,total=quiz.list.length;
+ const answered=q.pick!==undefined;
+ return `<section class="panel test">
+ <div class="row">${btn(ic('back',18)+t('稍后继续','Pause'),"go('courses')",'link')}<b>${practiceTitle(quiz)}</b><small>${n} / ${total}</small></div>
+ <div class="track"><span style="width:${100*n/total}%"></span></div>
+ <span class="label">${units()[q.i].title} · ${skillName(q.spec[0])}</span><h2 id="quizPrompt" tabindex="-1">${q.prompt}</h2>
+ ${!answered&&q.hint?`<blockquote id="hint" tabindex="-1">${clue(q.spec[0])}</blockquote>`:''}
+ <div class="choices">${q.choices.map((v,k)=>`<button ${answered?'disabled':''} class="${answered?(v===q.ans?'good':v===q.pick?'bad':''):''}" onclick="answer(${k})"><b>${'ABCD'[k]}</b>${v}</button>`).join('')}</div>
+ ${answered?`<div role="status" class="feedback ${q.pick===q.ans?'good':'bad'}"><b>${q.pick===q.ans?t('答对了！','Correct!'):t('再看一下，答案是 ','The answer is ')+q.ans}</b><br>${q.why}
+ ${q.pick!==q.ans?`<div>${explainChoice(q)}</div>${workedDiagram(q)}`:''}</div>
+ ${btn((n===total?t('查看结果','See results'):t('下一题','Next question'))+ic('right'),'advance()')}`:
+ q.hint?'':btn(ic('star',17)+t('给我一个提示','Show a hint'),"showHint()",'link')}
+ </section>`;
+}
+function answer(k){
+ const row=quiz.rows.at(-1);
+ if(row.pick!==-1||!integer(k,0,3))return;
+ row.pick=k;
+ const q=restoreQuestion(row);
+ p().log.push({...row,i:q.i,ok:q.pick===q.ans,at:Date.now()});
+ save();render();
+ const next=document.querySelector('.test .primary');
+ next.focus({preventScroll:true});
+ const feedback=document.querySelector('.feedback');
+ if(feedback.getBoundingClientRect().height+next.offsetHeight+40>innerHeight){
+   feedback.scrollIntoView({block:'start'});
+ }else next.scrollIntoView({block:'nearest'});
+}
+function advance(){
+ if(quiz.rows.at(-1).pick<0)return;
+ if(quiz.rows.length===quiz.list.length){
+   if(quiz.unit===-1)p().done=true;
+   p().draft=null;save();go('result');
+ }else{nextRow(quiz);save();render();scrollTo(0,0);$('quizPrompt').focus({preventScroll:true})}
+}
+// Reveal a diagram only after the learner commits to an answer.
+function workedDiagram(q){
+ const [a,b,c]=q.values;
+ let drawing;
+ switch(q.spec[0]){
+   case 0:drawing=diagram(0,a,b);break;
+   case 1:drawing=diagram(0,a,b+c);break;
+   case 3:drawing=diagram(1,a,b);break;
+   case 4:drawing=diagram(2,a,b);break;
+   case 5:drawing=diagram(2,a/b,b);break;
+   default:return '';
+ }
+ return '<div class="worked">'+drawing+'</div>';
+}
+// Match a distractor to an observable calculation, without guessing intent.
+function explainChoice(q){
+ const [a,b,c]=q.values,answer=Number(q.pick);
+ switch(q.spec[0]){
+   case 0:
+    if(q.pick===a+'/'+b)return t('分子和分母的位置反了。总份数写在分数线下面。','The two counts are reversed. Write the total under the line.');
+    break;
+   case 1:
+    if(q.pick===b+'/'+a)return t('你选的 '+q.pick+' 只算了第一部分。还要加上另外的 '+c+' 份。','Your choice, '+q.pick+', counts only the first part. Add the other '+c+' as well.');
+    break;
+   case 2:
+    if(answer===a*10+b)return t('米换算成厘米要乘 100。厘米换算成毫米才乘 10。','Multiply meters by 100 for centimeters. The factor 10 converts centimeters to millimeters.');
+    break;
+   case 3:
+    if(answer===b)return t('你选的 '+b+' 是终点刻度。从 '+a+' 厘米开始，前面的 '+a+' 厘米不算。','You chose '+b+', the end mark. The first '+a+' cm come before the object starts.');
+    if(answer===a+b)return t('相加得到两个刻度的和。长度是两点之间的差。','Adding gives the sum of the marks. Their difference gives the length.');
+    break;
+   case 4:
+    if(answer===2*(a+b))return t('你选的 '+answer+' 是周长的数值。面积要数内部的一平方厘米方格。','Your choice, '+answer+', gives the perimeter. Count the square centimeters inside for area.');
+    break;
+   case 5:
+    if(answer===a-b)return t('检验一下，所选边长乘以 '+b+' 应该得到 '+a+' 平方米。','Check your choice by multiplying it by '+b+'. The product should be '+a+' m².');
+ }
+ return clue(q.spec[0]);
+}
+function mistakeText(q){
+ return `<b>${q.prompt}</b><p>${t('你的答案','Your answer')} ${q.pick} · ${t('正确答案','Correct answer')} ${q.ans}</p>${q.why}<div>${explainChoice(q)}</div>`;
+}
+function resultPage(){
+ const a=quiz.rows.map(restoreQuestion),wrong=a.filter(q=>q.ans!==q.pick),i=weakest(),pending=reviewQueue();
+ return `<section class="panel test"><div class="row"><h1>${t('练习完成','Practice complete')}</h1><h2>${a.length-wrong.length} / ${a.length}</h2></div>
+ <p>${t('接下来建议学习','Next suggested topic: ')} <b>${units()[i].title}</b></p>
+ <div class="actions">${btn(t('去学习','Open lesson'),"go('lesson',"+i+")")}${btn(t('学习报告','Progress'),"go('report')",'secondary')}
+ ${pending.length?btn(t('练习同类题','Practice similar questions'),'startReview()','link'):''}</div>
+ ${wrong.map(q=>`<div class="review">${mistakeText(q)}</div>`).join('')}</section>`;
+}
+function notebook(){
+ const queue=reviewQueue(),misses=summary().misses;
+ return `<section class="panel notebook"><div class="row"><h2>${t('错题本','Mistake notebook')}</h2><b class="label">${queue.length} ${t('个题型待巩固','to review')}</b></div>
+ <p class="muted">${queue.length?t('每类展示最近一次错题。独立答对两道同类题，就能完成这项巩固。','Each skill shows its latest mistake. Solve two similar questions without hints to clear it.'):t('暂时没有待巩固的题型。','No skills awaiting review.')}</p>
+ ${queue.length?btn(t('开始错题巩固','Review mistakes')+ic('right',17),'startReview()'):''}
+ ${queue.map(({code,hits,row})=>`<div class="review"><div class="row"><b class="label">${skillName(code)} · ${hits}/2</b>${btn(t('单独练习','Practice')+ic('next',15),'startReview('+code+')','link')}</div>
+ <div>${mistakeText(restoreQuestion(row))}</div></div>`).join('')}
+ ${misses.length?`<details><summary>${t('查看最近错题','Recent mistakes')} · ${Math.min(20,misses.length)}</summary>${misses.slice(0,20).map(row=>`<div class="review"><small>${new Date(row.at).toLocaleDateString()} · ${skillName(row.spec[0])}</small><br>${mistakeText(restoreQuestion(row))}</div>`).join('')}</details>`:''}
+ </section>`;
+}
+
+// These interactives use only vector geometry and native range inputs.
+const defaults=[[4,3],[2,7],[5,3]];
+let exploration=defaults.map(pair=>pair.slice());
+function diagram(i,a,b){
+ const text=(x,y,s,size=15)=>`<text x="${x}" y="${y}" text-anchor="middle" fill="#214d42" font-size="${size}" font-weight="600">${s}</text>`;
+ let drawing='';
+ if(i===0){
+   const vertex=k=>[104+65*Math.sin(2*Math.PI*k/a),85-65*Math.cos(2*Math.PI*k/a)].join(' ');
+   for(let k=0;k<a;k++){
+     drawing+=`<path d="M104 85 L${vertex(k)} A65 65 0 0 1 ${vertex(k+1)} Z" fill="${k<b?'#ef9141':'#ffe4ae'}" stroke="#fff" stroke-width="3"/>`;
+   }
+   drawing+=text(245,71,b,34)+text(245,123,a,34)+'<path d="M216 84h58" stroke="#376855" stroke-width="3" stroke-linecap="round"/>';
+ }else if(i===1){
+   drawing='<rect x="10" y="92" width="320" height="56" rx="7" fill="#ffe7a7"/>';
+   const end=Math.max(12,b),scale=300/end;
+   for(let k=0;k<=end*10;k++){
+     const x=20+scale*k/10;
+     drawing+=`<path d="M${x} 92v${k%10?(k%5?9:16):24}" stroke="#896435" stroke-width="1.5"/>`;
+     if(!(k%10))drawing+=text(x,136,k/10,end>14?11:13);
+   }
+   const x=a*scale+20,w=(b-a)*scale;
+   drawing+=`<path d="M${x} 88V39h${w}v49" fill="none" stroke="#26946f" stroke-dasharray="4 3" stroke-width="2"/><path d="M${x} 57h${w-15}l15 10 -15 10H${x}Z" fill="#ffc489"/><rect x="${x}" y="57" width="${w-15}" height="20" fill="#4597ba"/><path d="M${x+w} 67l-7 -5v10Z" fill="#20475a"/>`+text(x+w/2,27,(b-a)+' cm');
+ }else{
+   const size=Math.min(32,254/a,121/b),x=175-a*size/2,y=96-b*size/2;
+   for(let r=0;r<b;r++)for(let c=0;c<a;c++){
+     drawing+=`<rect x="${x+c*size}" y="${y+r*size}" width="${size-1.4}" height="${size-1.4}" rx="2" fill="${r%2?'#8872cc':'#a994e6'}"/>`;
+   }
+   drawing+=text(175,y-12,a+' cm')+text(x-24,100,b+' cm',13);
+ }
+ return `<svg viewBox="0 0 340 170" aria-hidden="true">${drawing}</svg>`;
+}
+function controls(i){
+ return [
+  [t('平均分成','Equal slices'),t('取出','Slices taken'),2,10],
+  [t('起点 (cm)','Start (cm)'),t('终点 (cm)','End (cm)'),0,8],
+  [t('长 (cm)','Length (cm)'),t('宽 (cm)','Width (cm)'),1,10]
+ ][i];
+}
+function manipulative(i){
+ const [first,second,min,max]=controls(i);
+ const [a,b]=exploration[i];
+ const inputs=[first,second].map((name,j)=>`<label><span>${name}<strong id="reading${j}"></strong></span>
+ <input type="range" id="slide${j}" min="${j?(i===0?0:1):min}" max="${j?12:max}" value="${j?b:a}" oninput="adjust(${i})"></label>`).join('');
+ return `<section class="sandbox c${i}"><div class="row"><b>${ic('star',17)}${t('动手试一试','Try it yourself')}</b>${btn(t('重置','Reset'),'resetExplore('+i+')','link')}</div>
+ <div class="experiment"><div id="diagram"></div><div>${inputs}</div></div>
+ <div class="challenge" aria-live="polite"><strong id="equation"></strong><span id="goal"></span></div></section>`;
+}
+function resetExplore(i){
+ // Update the dependent limits before the browser clamps the second value.
+ $('slide0').value=defaults[i][0];adjust(i,defaults[i][1]);
+}
+function adjust(i,resetTo){
+ const a=Number($('slide0').value),second=$('slide1');
+ second.min=i===1?a+1:i===0?0:1;
+ second.max=[a,12,8][i];
+ if(resetTo!==undefined)second.value=resetTo;
+ const b=Number(second.value);
+ exploration[i]=[a,b];
+ $('reading0').textContent=a;$('reading1').textContent=b;
+ $('diagram').innerHTML=diagram(i,a,b);
+ $('equation').textContent=[b+'/'+a,b+' − '+a+' = '+(b-a)+' cm',a+' × '+b+' = '+a*b+' cm²'][i];
+ const solved=[a===3&&b===2,b-a===6,a*b===24][i];
+ const goal=[t('分成 3 份，取出 2 份。','Take 2 of 3 equal slices.'),t('让铅笔长 6 厘米。','Make the pencil 6 cm long.'),t('搭出面积为 24 cm² 的长方形。','Build a rectangle of 24 cm².')][i];
+ $('goal').textContent=solved?t('✓ 挑战成功！','✓ Challenge complete!'):t('挑战 · ','Goal · ')+goal;
+ $('goal').classList.toggle('solved',solved);
+}
+
+// Paper practice for classes with fewer devices than learners.
+let sheet=[],withAnswers=false,focused=false;
+function newSheet(targeted=true,answers=false){
+ const queue=reviewQueue().map(r=>r.code);
+ focused=targeted&&queue.length>0;
+ const focus=focused?queue:[0,1,2,3,4,5];
+ const avoid=new Set();
+ sheet=Array.from({length:6},(_,i)=>{
+   const code=focus[i%focus.length];
+   return freshRow(code,advanced(code),avoid);
+ });
+ withAnswers=answers;go('paper');
+}
+function paperPage(){
+ const rows=sheet.map(restoreQuestion);
+ const title=focused?t('错题专项练习','Targeted practice'):t('数学综合练习','Mixed practice');
+ return `<section class="paperTools row">${btn(ic('back')+t('学习报告','Progress'),"go('report')",'link')}
+ <div class="actions">${reviewQueue().length?btn(focused?t('改为综合练习','Use mixed practice'):t('改为错题专项','Focus on mistakes'),'newSheet(!focused,withAnswers)','link'):''}<label class="toggle"><input type="checkbox" ${withAnswers?'checked':''} onchange="withAnswers=this.checked;$('solutions').hidden=!withAnswers">${t('附上答案页','Include answer key')}</label>
+ ${btn(t('换一组','Refresh'),'newSheet(focused,withAnswers)','secondary')}${btn(t('打印 / 存为 PDF','Print / Save PDF'),'window.print()')}</div></section>
+ <article class="panel sheet"><div class="row"><h2>LightSeed · ${title}</h2><small>${t('姓名','Name')} __________</small></div>
+ ${rows.map((q,i)=>`<div class="exercise"><b>${i+1}. ${q.prompt}</b><div>${q.choices.map((v,j)=>`<span>${'ABCD'[j]}. ${v}</span>`).join('')}</div></div>`).join('')}</article>
+ <article id="solutions" class="panel sheet" ${withAnswers?'':'hidden'}><h2>${t('答案与解析','Answer key')}</h2>
+ ${rows.map((q,i)=>`<div class="exercise"><b>${i+1}. ${'ABCD'[q.choices.indexOf(q.ans)]}. ${q.ans} · ${skillName(q.spec[0])}</b><p>${q.why}</p></div>`).join('')}</article>`;
+}
+
+const paths={
+ book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+ lab:'M8 3h8M10 3v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8',
+ graph:'M4 20V11h3v9zM11 20V4h3v16zM18 20V8h3v12z',
+ home:'m3 10 9-8 9 8v10H15v-6H9v6H3z',
+ language:'M2 5h12M8 2v3M4 9q3 5 8 7M12 5q-2 8-9 12M12 21l5-13 5 13M14 17h6',
+ person:'M2 20q1-6 7-6t7 6M9 3a4 4 0 1 0 .01 0M16 4q5 3 0 7M18 14q4 1 4 6',
+ gear:'M9 4l.6-2h4.8l.6 2 2 1.2 2-.4 2.5 4-1.3 1.6v3l1.3 1.7-2.5 4-2-.4-2 1.2-.6 2H9.6L9 20l-2-1.2-2 .4-2.5-4 1.3-1.7v-3L2.5 9 5 5l2 .4z M15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0',
+ right:'M4 12h16m-7-7 7 7-7 7',back:'M20 12H4m7-7-7 7 7 7',down:'m6 9 6 6 6-6',next:'m9 5 7 7-7 7',
+ send:'M12 20V4M5 11l7-7 7 7',close:'m6 6 12 12M6 18 18 6',check:'m4 12 5 5L20 6',
+ clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
+ cloud:'M7 19a5 5 0 0 1-1-10 6.6 6.6 0 0 1 13 1 4.5 4.5 0 0 1-1 9H7m2-6 2 2 4-4',
+ ruler:'M2 16 16 2l6 6L8 22Zm4-4 2 2m2-6 3 3m1-7 2 2',
+ star:'M10 4q1 9 9 9-8 1-9 9-1-8-9-9 8 0 9-9ZM19 2v6m-3-3h6',
+ sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2M1 12h2M21 12h2M12 21v2M4 4l1.5 1.5M18.5 18.5 20 20M4 20l1.5-1.5M18.5 5.5 20 4',
+ chat:'M21 12a9 9 0 0 1-13 8l-6 1 2-5a9 9 0 1 1 17-4ZM8 12h.1m3.9 0h.1m3.9 0h.1'
+};
+const ic=(id,w=20)=>`<svg width="${w}" height="${w}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[id]}"/></svg>`;
+const art=(id,c='')=>`<svg class="${c}" viewBox="${id==='land'?'0 0 1120 284':id==='avatar'?'0 0 168 184':id==='sample'?'0 0 720 440':'0 0 200 128'}" aria-hidden="true"><use href="#${id}" width="100%" height="100%"/></svg>`;
+const avatar=()=>`<span class="avatar">${art('avatar')}</span>`;
+const btn=(txt,action,cls='primary')=>`<button class="${cls}" onclick="${action}">${txt}</button>`;
+let page='home',lesson=0,quiz=null,noticeTimer;
+function toast(s){$('toast').textContent=s;$('toast').className='show';clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('toast').className='',3600)}
+function openBox(title,body,wide=false){
+ const d=$('dialog');d.className=wide?'wide':'';
+ d.innerHTML=`<div class="row"><h2>${title}</h2><button class="icon" aria-label="${t('关闭','Close')}" onclick="closeBox()">${ic('close')}</button></div>${body}`;
+ if(!d.open)d.showModal();
+ d.scrollTop=0;
+}
+function closeBox(){$('dialog').close()}
+$('dialog').onclick=e=>{if(e.target!==e.currentTarget)return;const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeBox()};
+function go(dest,i){closeBox();page=dest;if(i!=null)lesson=i;render();scrollTo(0,0)}
+const heading=(title,desc)=>`<section class="heading"><h1>${title}</h1><p>${desc}</p></section>`;
+function render(){
+ observing?.disconnect();observing=null;
+ document.documentElement.lang=en?'en':'zh-CN';
+ let active=page==='paper'?'report':['quiz','lesson','result'].includes(page)?'courses':page;
+ const tabs=[['home','home','学习首页','Home'],['courses','book','课程中心','Lessons'],['lab','lab','测量实验室','Measure'],['report','graph','学习报告','Progress']];
+ $('top').innerHTML=`<div class="wrap header">
+ <button class="brand" onclick="go('home')"><svg width="39" height="40" viewBox="0 0 42 42" fill="currentColor" aria-hidden="true"><path d="M2 18q10 0 17 7v15Q14 34 2 34Z"/><path d="M40 18Q30 18 23 25v15q6-6 17-6Z"/><path d="M21 21Q19 6 36 2q2 16-15 19" fill="#56ad53"/><path d="M18 20Q6 19 6 7q12 0 12 13" fill="#8bc254"/></svg>LightSeed</button>
+ <nav>${tabs.map(([dest,icon,z,e])=>btn(ic(icon,18)+t(z,e),`go('${dest}')`,active===dest?'selected':'')).join('')}</nav>
+ <div class="tools">${btn(ic('language')+t('中文','EN'),'switchLanguage()','lang')}<button class="icon" title="${t('设置','Settings')}" aria-label="${t('设置','Settings')}" onclick="settings()">${ic('gear',21)}</button>
+ <button class="profile" onclick="profiles()" aria-label="${t('切换学生','Switch learner')}">${avatar()}<b>${who()}</b>${ic('down',15)}</button></div></div>`;
+ $('root').innerHTML=`<div class="wrap main">${storageNotice()}${({home,courses,paper:paperPage,lesson:lessonPage,quiz:quizPage,result:resultPage,lab:labPage,report:reportPage,teacher:teacherPage}[page])()}
+ <footer><span>${ic('cloud',17)} ${!canStore?t('当前只能临时保存','Session only'):t('学习记录保存在本机','Progress saved on this device')}</span>${btn(ic('person',17)+t('教师视图','Teacher view'),"go('teacher')",'link')}</footer></div>`;
+ if(page==='lab')mountLab();
+ if(page==='lesson')adjust(lesson);
+ if($('messages'))$('messages').scrollTop=$('messages').scrollHeight;
+}
+function switchLanguage(){
+ const draft=$('question')?.value;
+ data.lang=en=1-en;save();chatReset();render();
+ if(draft)$('question').value=draft;
+}
+function cards(){
+ return `<div class="cards">${units().map(({title,tag},i)=>{
+ const a=stats()[i];
+ return `<button class="course" onclick="go('lesson',${i})">
+ <span class="cover c${i}">${art('a'+i)}</span>
+ <span class="coursebody"><small>${tag}</small><strong>${title}</strong><span class="tiny">${ic('clock',15)}${t('约 5 分钟','5 min')}<i></i>${t('4 道练习','4 questions')}</span>
+ ${a.n?`<span class="track"><span style="width:${a.pct}%"></span></span><small>${t('掌握度估计','Est. mastery')} ${a.pct}%</small>`:`<span class="start">${t('开始学习','Start lesson')} ${ic('right',16)}</span>`}</span></button>`
+ }).join('')}</div>`
+}
+function home(){
+ const a=p().done,u=units()[weakest()],d=p().draft,open=reviewQueue();
+ const line=d?resumeText(d):a?t('今天推荐学习「'+u.title+'」，一起进步吧。','Try '+u.title+' for your next step.'):t('用 6 道小题，找到适合你的学习起点。','Find your starting point with six quick questions.');
+ const cta=d?t('继续练习','Resume'):a?t('学习推荐课程','Try this lesson'):t('开始学情小测','Take a quick quiz');
+ return `<section class="hero">${art('land','land')}
+ <div class="intro"><div class="eyebrow">${ic('sun',20)}${t('小学数学  ·  自主学习','PRIMARY MATH  ·  SELF-STUDY')}</div>
+ <h1>${t('你好，','Hello, ')}${who()}${t('！','!')}</h1>
+ <p>${line}</p>
+ ${btn(cta+ic('right',19),d?'resume()':a?"go('lesson',weakest())":'start(-1)')}
+ </div></section>
+ <div class="dashboard"><section><div class="row rowtitle"><h2>${t('探索课程','Explore lessons')}</h2>${btn(t('全部课程','All lessons')+ic('next',16),"go('courses')",'link')}</div>${cards()}
+ ${open.length?`<button class="labteaser revise" onclick="go('report');document.querySelector('.notebook').scrollIntoView()"><span class="labicon">${ic('book',24)}</span><span><b>${t('错题本','Mistake notebook')} · ${open.length}</b><small>${t('下一步，巩固','Practice next · ')}${skillName(open[0].code)}</small></span>${ic('right')}</button>`:''}
+ <button class="labteaser" onclick="go('lab')"><span class="labicon">${ic('ruler',26)}</span><span><b>${t('测量实验室','Measurement lab')}</b><small>${t('用一张照片，量一量身边的物品。','Measure everyday objects from a photo.')}</small></span>${ic('right')}</button>
+ </section>${tutor()}</div>`;
+}
+function resumeBanner(){
+ return p().draft?`<button class="strip row resume" onclick="resume()"><b>${resumeText(p().draft)}</b>${ic('right')}</button>`:'';
+}
+function courses(){return heading(t('课程中心','Lessons'),t('选择一个单元学习，也可以先用 6 道题了解自己的掌握情况。','Choose a topic or start with a six-question check-up.'))+resumeBanner()+`<section class="strip row"><b>${ic('star')}${t('学情小测 · 3 个知识点','Quick quiz · 3 skills')}</b>${btn(t('开始小测','Start quiz')+ic('right'),'start(-1)')}</section>`+cards()}
+function lessonPage(){
+ let u=units()[lesson];
+ return `<div class="dashboard"><section>${btn(ic('back')+t('全部课程','All lessons'),"go('courses')",'link')}
+ <article class="panel reading"><div class="lessonicon c${lesson}">${art('a'+lesson)}</div><p class="label">${u.tag}</p><h1>${u.title}</h1><p>${u.lead}</p>${manipulative(lesson)}<blockquote>${u.rule} ${u.tip}</blockquote>
+ <div class="actions">${btn(t('开始练习','Practice')+ic('right'),'start(lesson)')}${lesson!==0?btn(t('动手测量','Open lab'),"go('lab')",'secondary'):''}</div></article></section>${tutor()}</div>`
+}
+function reportPage(){
+ const x=p();
+ return heading(t('学习报告','Progress'),who()+t(' · 本机累计记录',' · On this device'))+
+ `${resumeBanner()}<div class="metrics">${[[x.log.length,t('已答题目','Answers')],[score(),t('正确率','Accuracy')],[x.labs.length,t('测量记录','Measurements')]].map(([v,t])=>`<div class="panel"><small>${t}</small><h2>${v}</h2></div>`).join('')}</div>
+ <section class="panel"><div class="row"><h2>${t('知识点掌握度','Skill estimates')}</h2>${btn(t('生成练习单','Worksheet')+ic('book',16),'newSheet()','secondary')}</div>
+ ${stats().map(a=>`<div class="skill"><div class="row"><b>${units()[a.i].title}</b><span>${a.n?a.pct+'%':t('待测','Unassessed')}</span></div><div class="track"><span style="width:${a.pct}%"></span></div><small>${t('答对','Correct')} ${a.hits} / ${a.n}</small></div>`).join('')}
+ <p class="muted">${t('每个单元分别估计掌握度。仅靠提示最多升到 60%。同类题独立答对两次后才可能加难。结果仅供参考。','Hints alone can raise a topic estimate to 60%. Harder problems require two independent successes on the same skill. Estimates are approximate.')}</p>
+ ${btn(x.log.length?t('练习薄弱项','Practice next skill'):t('开始小测','Start quiz'),x.log.length?'start(weakest())':'start(-1)')}</section>
+ ${learnerSummary(x)}
+ ${notebook()}
+ <section class="panel"><h2>${t('最近的测量','Recent measurements')}</h2>${x.labs.slice(-5).reverse().map(l=>`<div class="review row"><span>${new Date(l.at).toLocaleDateString()} · ${l.demo?t('示例','Sample'):t('照片','Photo')}</span><b>${l.cm} cm ${l.checked?'✓':''}</b></div>`).join('')||`<p>${t('还没有测量记录。','No measurements yet.')}</p>`}${x.labs.some(l=>l.checked)?`<small>✓ ${t('已完成毫米换算','Converted to millimeters')}</small><br>`:''}${btn(t('进入实验室','Go to lab')+ic('right'),"go('lab')",'link')}</section>`
+}
+function teacherPage(){
+ return heading(t('教师视图','Teacher view'),t('仅汇总当前浏览器中的学习档案。共用设备请使用昵称，所有使用者都能查看。','Only profiles in this browser appear here. Use nicknames on shared devices. Anyone on this device can access this view.'))+
+ `${groupReview()}
+ <section class="panel"><div class="row"><h2>${t('学生档案','Learners')} · ${data.profiles.length}</h2>${btn(t('管理档案','Manage'),'profiles()','secondary')}</div>
+ ${data.profiles.map((x,i)=>`<div class="row review"><div><b>${who(x)}</b><p>${x.log.length} ${t('题 · 正确率','answers · accuracy')} ${score(x)} · ${x.labs.length} ${t('次测量','measures')}</p><small>${topicLabels(x)} · ${goalText(x)}</small><br><small>${x.log.length?t('建议复习 ','Suggested: ')+units()[weakest(x)].title:t('建议先做学情小测','Start with the quiz')}</small></div>${btn(t('切换查看','Switch')+ic('next'),`choose(${i},'report')`,'link')}</div>`).join('')}</section>`
+}
+function groupReview(){
+ const counts=Array(6).fill(0);
+ for(const x of data.profiles)for(const item of reviewQueue(x))counts[item.code]++;
+ const active=counts.map((count,code)=>({count,code})).filter(a=>a.count).sort((a,b)=>b.count-a.count);
+ return active.length?`<section class="panel"><h2>${t('共同难点','Common difficulties')}</h2>
+ <p class="muted">${t('按还需独立练习的学生人数排序。切换到个人报告可生成针对性练习单。','Ranked by learners still practicing. Open a profile for a tailored worksheet.')}</p>
+ ${active.map(a=>`<div class="classSkill"><b>${skillName(a.code)}</b><span class="track"><span style="width:${100*a.count/data.profiles.length}%"></span></span><span>${a.count} / ${data.profiles.length}</span></div>`).join('')}</section>`:'';
+}
+function choose(i,to='home',persist=true){data.current=i;network=false;if(persist)save();chatReset();clearLab();quiz=null;sheet=[];exploration=defaults.map(pair=>pair.slice());go(to)}
+function profiles(){
+ openBox(t('学习档案','Learners'),`<p>${t('记录仅保存在当前浏览器中，请使用昵称。','Use nicknames. Records stay in this browser.')}</p>
+ ${data.profiles.map((x,i)=>btn(avatar()+who(x)+(i===data.current?ic('check'):''),'choose('+i+')','list')).join('')}
+ <div class="profile-prefs">${btn(who()+' · '+t('兴趣与目标','Interests & goals')+ic('next',16),'editProfile()','link')}<small>${topicLabels(p())} · ${goalText(p())}</small></div>
+ <form class="field" onsubmit="addLearner(event)"><input id="nickname" required maxlength="10" placeholder="${t('新学生昵称','New nickname')}" aria-label="${t('昵称','Nickname')}"><button class="primary">${t('添加','Add')}</button></form>
+ <div class="port"><b>${t('离线转移档案','Transfer offline')}</b><p>${t('包含当前昵称、兴趣、每日目标、学习进度和测量记录。明文文件，请妥善保管。','Contains this nickname, interests, goal, progress and measurements in plain text. Store privately.')}</p>
+ <div class="actions">${btn(t('导出当前档案','Export profile'),'backup()','secondary')}
+ <label class="upload">${t('导入新档案','Import profile')}<input id="profileFile" type="file" accept=".json,application/json" onchange="importProfile(this)"></label></div><small id="importStatus" role="status"></small></div>
+ ${btn(ic('person')+t('教师视图','Teacher view'),"go('teacher')",'link')}`)
+}
+function addLearner(e){e.preventDefault();let name=$('nickname').value.trim();if(!name||nameTaken(name)){$('nickname').setCustomValidity(t('请换一个昵称','Choose a different nickname'));$('nickname').reportValidity();$('nickname').oninput=()=>$('nickname').setCustomValidity('');return}
+ choose(data.profiles.push(learner(name))-1);toast(t('点击头像设置兴趣与目标','Open the profile to choose interests and a goal'))}
+
+const fresh=()=>[[86,190],[246,190],[340,32],[640,32]];
+let lastMeasurement=null,observing=null;
+let points=fresh(),ref='8',photo='',selected=0,placed=4;
+function clearLab(){lastMeasurement=null;if(photo)URL.revokeObjectURL(photo);photo='';placed=4;ref='8';points=fresh();selected=0}
+function lengthOf(a,b){return Math.hypot(a[0]-b[0],a[1]-b[1])}
+function measured(){
+ if(placed<4||!(Number(ref)>=.01&&Number(ref)<=10000))return null;
+ let [a,b,c,d]=points,base=lengthOf(a,b);
+ if(base<12||lengthOf(c,d)<4)return null;
+ // Round the estimate once, to the nearest millimeter (decimal half up).
+ const mm=lengthOf(c,d)*Number(ref)*10/base;
+ const result=(Math.round(mm+Number.EPSILON*mm*2)/10).toFixed(1);
+ return Number(result)>0?result:null;
+}
+function labPage(){
+ return heading(t('测量实验室','Measurement lab'),t('用已知长度当尺子。照片只在本机处理，不上传，也不保存。','Use a known length as your ruler. Images stay on this device and are never saved.'))+
+ `<div class="labgrid"><section class="panel"><div class="row"><h2>${photo?t('我的照片','My photo'):t('示例 · 量出笔记本的宽','Sample · Notebook width')}</h2>${btn(t('还原示例','Reset sample'),'clearLab();render()','link')}</div>
+ <div id="board">${photo?`<img alt="${t('待测物品','Object')}" src="${photo}" id="picture">`:art('sample')}
+ <svg id="overlay" viewBox="0 0 720 440" preserveAspectRatio="none"></svg></div>
+ <div class="actions"><label class="upload">${t('选择照片或拍照','Choose or take photo')}<input type="file" id="photo" accept="image/jpeg,image/png,image/webp" onchange="loadPhoto(this)"></label>${btn(t('重标四个点','Mark points again'),'restartPoints()','secondary')}</div>
+ <p class="muted">${t('垂直俯拍，让参照物和被测物在同一平面。避免包含人脸或个人信息。结果仅供数学练习。','Shoot straight down. Keep both items on one flat surface. Leave out faces and personal details. Estimates are for practice only.')}</p></section>
+ <section class="panel steps"><div class="pointLabel"><b>1</b>${t('标出参照物两端','Mark reference ends')}</div>
+ <p>${t('用橙色的 A、B 标记已知长度。','Place orange marks A and B on a known length.')}</p>
+ <label class="measure">${t('实际长度','Actual length')} <input id="ref" type="number" min="0.01" max="10000" step="any" value="${esc(ref)}" oninput="ref=this.value;drawMarks()"> cm</label>
+ <div class="pointLabel green"><b>2</b>${t('标出物品两端','Mark the object')}</div><p>${t('绿色的 C、D 之间就是要测的距离。','The green segment C–D is the length to find.')}</p>
+ <div id="tools" class="actions">${['A','B','C','D'].map((n,i)=>btn(n,'selectPoint('+i+')','mark')).join('')}</div><small id="help"></small>
+ <div class="value" aria-live="polite"><small>${t('估算长度','Estimated length')}</small><h1 id="output"></h1><small id="formula"></small></div>
+ <button class="primary" id="saveLab" onclick="saveMeasure()">${ic('check',18)}${t('记录并挑战','Save & practice')}</button>
+ </section></div>`
+}
+function loadPhoto(input){
+ const f=input.files[0];if(!f)return;
+ if(!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>15*1024*1024){toast(t('请选择 15 MB 内的 JPG、PNG 或 WebP 图片。','Choose a JPG, PNG or WebP up to 15 MB.'));return}
+ const url=URL.createObjectURL(f),tmp=new Image();
+ input.value='';
+ input.dataset.photo=url;
+ tmp.onload=()=>{if(!input.isConnected||input.dataset.photo!==url){URL.revokeObjectURL(url);return}clearLab();photo=url;placed=0;points=[];ref='';render()};
+ tmp.onerror=()=>{URL.revokeObjectURL(url);toast(t('无法读取图片，请换一张。','Cannot read that image.'))};tmp.src=url
+}
+function restartPoints(){points=[];placed=0;selected=0;drawMarks()}
+function selectPoint(i){if(i<=placed)selected=i;drawMarks()}
+function mountLab(){
+ const o=$('overlay');let drag=null,frame=0;
+ if(typeof ResizeObserver==='function'){
+   observing=new ResizeObserver(()=>{if(o.isConnected)drawMarks()});
+   observing.observe(o);
+ }
+ if(photo){
+ const pic=$('picture'),sync=()=>{if(pic.isConnected)drawMarks()};pic.onload=sync;if(pic.complete)sync()
+ }
+ // Track a drag relative to its grab point. Tapping a handle must not shift it.
+ function move(e){
+   const {bounds:b,h,index,dx,dy}=drag;
+   points[index]=[Math.min(720,Math.max(0,(e.clientX-b.left)*720/b.width+dx)),
+     Math.min(h,Math.max(0,(e.clientY-b.top)*h/b.height+dy))];
+   placed=points.length;
+ }
+ o.onpointerdown=e=>{
+   if(drag||!e.isPrimary||e.button!==0)return;
+   const bounds=o.getBoundingClientRect(),h=height();
+   if(!bounds.width||!bounds.height)return;
+   const hit=placed===4?e.target.getAttribute('data-i'):null;
+   if(placed===4&&hit===null)return;
+   e.preventDefault();o.setPointerCapture(e.pointerId);
+   if(hit!==null)selected=Number(hit);
+   const dx=hit===null?0:points[selected][0]-(e.clientX-bounds.left)*720/bounds.width;
+   const dy=hit===null?0:points[selected][1]-(e.clientY-bounds.top)*h/bounds.height;
+   drag={id:e.pointerId,index:selected,bounds,h,dx,dy};
+   if(hit===null)move(e);
+   drawMarks();
+ };
+ o.onpointermove=e=>{
+   if(e.pointerId!==drag?.id)return;
+   move(e);
+   if(!frame)frame=requestAnimationFrame(()=>{frame=0;if(o.isConnected)drawMarks()});
+ };
+ function finish(e){
+   if(e.pointerId!==drag?.id)return;
+   cancelAnimationFrame(frame);frame=0;drag=null;
+   if(placed<4)selected=placed;
+   drawMarks();
+   if($('tools').contains(document.activeElement))$('tools').children[selected].focus({preventScroll:true});
+ }
+ o.onpointerup=o.onpointercancel=o.onlostpointercapture=finish;
+ $('tools').addEventListener('focusin',e=>{
+   const i=[...$('tools').children].indexOf(e.target);
+   if(i>=0&&i<=placed&&i!==selected)selectPoint(i);
+ });
+ $('tools').onkeydown=e=>{
+ const dir={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+ if(!dir||!points[selected])return;e.preventDefault();
+ points[selected]=points[selected].map((v,k)=>Math.min(k?height():720,Math.max(0,v+dir[k]*(e.shiftKey?10:1))));drawMarks()};
+ drawMarks()
+}
+function height(){let img=$('picture');return img?.naturalWidth?720*img.naturalHeight/img.naturalWidth:440}
+function drawMarks(){
+ const o=$('overlay');o.setAttribute('viewBox','0 0 720 '+height());
+ let lines='',circles='';const sz=Math.max(12,Math.min(44,14*720/Math.max(1,o.clientWidth)));
+ points.forEach(([x,y],i)=>{
+ const col=i<2?'#c66012':'#03765c';
+ if(i%2)lines+=`<line x1="${points[i-1][0]}" y1="${points[i-1][1]}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="5"/>`;
+ circles+=`<g transform="translate(${x} ${y})"><circle r="${sz}" stroke="white" stroke-width="${i===selected?4:2}" fill="${col}" data-i="${i}"/><text fill="white" text-anchor="middle" font-size="${sz}" font-weight="bold" dy=".34em" style="pointer-events:none">${'ABCD'[i]}</text></g>`
+ });
+ o.innerHTML=lines+circles;
+ [...$('tools').children].forEach((b,i)=>{b.classList.toggle('chosen',i===selected);b.setAttribute('aria-pressed',String(i===selected));b.disabled=i>placed});
+ $('help').textContent=placed<4?t('点击图片标记 ','Tap the image for ' )+'ABCD'[selected]:t('拖动圆点，或选中上方字母后用方向键微调。','Drag a point, or select a letter and use the arrow keys.');
+ let value=measured();
+ $('output').textContent=value?value+' cm':'—';
+ const reason=placed<4?t('请依次标好四个点。','Mark all four points in order.'):
+   !(Number(ref)>=.01&&Number(ref)<=10000)?t('参照长度应在 0.01 到 10000 cm 之间。','Enter a reference from 0.01 to 10000 cm.'):
+   lengthOf(points[0],points[1])<12?t('参照线太短，请拉开 A、B。','Move A and B farther apart.'):
+   lengthOf(points[2],points[3])<4?t('测量线太短，请拉开 C、D。','Move C and D farther apart.'):
+   t('结果小于 0.05 cm，无法保留到 0.1 cm。请核对参照长度。','Below 0.05 cm. Check the reference length. Results display to 0.1 cm.');
+ $('formula').textContent=value?`CD ÷ AB × ${Number(ref)} cm`:reason;
+ $('saveLab').disabled=!value||Number(value)<=0;
+}
+function saveMeasure(){
+ let cm=measured();if(!cm)return;
+ const signature=JSON.stringify([points,Number(ref),!!photo]);
+ if(lastMeasurement?.signature!==signature){
+   const entry={cm,demo:!photo,at:Date.now(),checked:false};
+   p().labs.push(entry);lastMeasurement={signature,entry};
+   if(!save()||document.querySelector('.notice'))render();
+ }
+ openBox(canStore?t('测量已记录','Measurement saved'):t('临时测量','Temporary measurement'),`${storageNotice()}<p>${t('你测得的长度是','Your result was')} <b>${cm} cm</b> ${t('换成毫米是多少？','How many millimeters is that?')}</p>
+ <form class="field" onsubmit="event.preventDefault();checkMeasure()"><input required id="mm" type="number" step="any" placeholder="mm" aria-label="mm"><button class="primary">${t('检查','Check')}</button></form><p id="reply" role="status"></p>${btn(t('查看学习报告','View progress')+ic('right'),"go('report')",'link')}`)
+}
+function checkMeasure(){
+ const entry=lastMeasurement.entry,mm=Math.round(Number(entry.cm)*10);
+ const ok=Number($('mm').value)===mm;
+ if(ok&&!entry.checked){
+   entry.checked=true;
+   const stored=save();
+   if(!stored||document.querySelector('.notice')){
+     render();
+     $('dialog').querySelector('.notice')?.remove();
+     $('dialog').querySelector('h2').textContent=stored?t('测量已记录','Measurement saved'):t('临时测量','Temporary measurement');
+     if(!stored)$('reply').insertAdjacentHTML('afterend',storageNotice());
+   }
+ }
+ $('reply').textContent=ok?t('答对了！','Correct!')+' '+entry.cm+' cm = '+mm+' mm':t('1 厘米等于 10 毫米，再试一下。','Try again. 1 cm = 10 mm.');
+}
+
+// The optional network mode only works through the local Python server.
+const server=location.protocol==='http:'&&['127.0.0.1','localhost'].includes(location.hostname);
+let chatController=null,network=false,pending=false,messages=[],generation=0;
+function chatReset(){chatController?.abort();chatController=null;messages=[];generation++;pending=false}
+const hints=()=>page==='lesson'?[
+ ['1/3 + 1/6',t('什么是分母？','What is a denominator?')],
+ [t('2米5厘米等于多少厘米？','2 m 5 cm to cm'),t('1厘米等于多少毫米？','1 cm to mm')],
+ [t('长5厘米，宽3厘米，面积是多少？','Area of 5 cm x 3 cm'),t('什么是周长？','What is perimeter?')]
+ ][lesson]:[t('分数是什么意思？','What is a fraction?'),t('1 米等于多少厘米？','How many cm in 1 m?'),t('长方形面积怎么算？','How do I find area?')];
+function tutor(){
+ return `<aside class="panel tutor"><div class="row"><div class="buddy">${avatar()}<div><h2>${t('微光老师','Seed Tutor')}</h2>
+ <small><i></i>${network?t('AI 模型已开启','AI enabled'):t('离线辅导','Offline lessons')}</small></div></div>
+ <button class="icon" aria-label="${t('辅导设置','Tutor settings')}" onclick="settings()">${ic('gear',19)}</button></div>
+ <div id="messages" aria-live="polite"><div class="bubble">${t('你好呀！今天有什么数学问题想和我一起探索？','Hi! What math question would you like to explore today?')}</div>
+ ${messages.map(m=>`<div class="bubble ${m.user?'mine':''}">${m.label?`<small>${esc(m.label)}</small>`:''}${esc(m.s)}</div>`).join('')}
+ ${pending?`<div class="bubble">${t('正在思考…','Thinking…')}</div>`:''}</div>
+ ${messages.length?btn(t('清空对话','Clear conversation'),'chatReset();refreshTutor(true)','link tiny'):`<div class="prompts">${hints().map((h,i)=>btn(ic('star',15)+h,'ask(hints()['+i+'])','prompt')).join('')}</div>`}
+ <form class="field" onsubmit="event.preventDefault();ask($('question').value)"><input id="question" required maxlength="350" autocomplete="off" aria-label="${t('数学问题','Math question')}" placeholder="${t('输入你的数学问题…','Ask a math question…')}"><button class="primary" aria-label="${t('发送','Send')}" ${pending?'disabled':''}>${ic('send')}</button></form></aside>`
+}
+function retrieve(q){
+ const groups=[/分数|分母|分子|饼|几份|几分|fraction|numerator|denominator|pizza|pie|slice|[/]/i,/厘米|毫米|长度|多少米|换算|单位|直尺|尺子|量|\bcm\b|\bmm\b|met(er|re)|ruler|length|measure|\d\s*米/i,/面积|正方形|长方形|矩形|周长|方格|平方|perimeter|rectangle|square|area/i];
+ const rank=units().map((u,i)=>({i,u,v:(groups[i].test(q)?10:0)+(q.includes(u.title)?5:0)}));
+ if(/面积|周长|长方形|矩形|perimeter|area|rectangle/i.test(q))rank[2].v+=3;
+ const hit=rank.sort((a,b)=>b.v-a.v)[0];return hit.v?hit.u:null;
+}
+// A few transparent, deterministic worked examples are available without a model.
+function workedExample(raw){
+ const q=raw.trim().toLowerCase().normalize('NFKC').replace(/[？?。!]$/,'').trim();
+ const convert=q.match(/^(?:how many (millimeters?|centimeters?|meters?|mm|cm|m) (?:are )?in )?(\d{1,6}(?:\.\d{1,4})?)\s*(毫米|厘米|米|mm|cm|m)(?:\s*(?:等于|是|有|换成|换算成|=|in|to)\s*(?:多少|几)?\s*(毫米|厘米|米|mm|cm|m))?$/);
+ if(convert && !!convert[1]!==!!convert[4]){
+ const unit=x=>x.replace(/^millimeters?$|^毫米$/,'mm').replace(/^centimeters?$|^厘米$/,'cm').replace(/^meters?$|^米$/,'m');
+ const a=unit(convert[3]),b=unit(convert[1]||convert[4]);
+ const scale={mm:1,cm:10,m:1000},factor=scale[a]/scale[b];
+ const decimal=x=>x.toFixed(7).replace(/\.?0+$/,'');
+ const n=decimal(Number(convert[2])),result=decimal(Number(n)*factor);
+ if(a===b)return n+' '+a+' = '+n+' '+b;
+ return n+' '+a+' = '+result+' '+b+'\n'+(factor>=1?'1 '+a+' = '+factor+' '+b+' → '+n+' × '+factor:'1 '+b+' = '+1/factor+' '+a+' → '+n+' ÷ '+1/factor)+' = '+result;
+ }
+ const mixed=q.match(/^(\d{1,5})\s*(?:米|m)\s*(?:and\s+|零\s*)?(\d{1,4})\s*(?:厘米|cm)\s*(?:等于|是|=|in|to|换成)\s*(?:多少|几)?\s*(毫米|厘米|米|mm|cm|m)$/);
+ if(mixed){
+   const [,a,b,u]=mixed,cm=Number(a)*100+Number(b);
+   const more=/^(米|m)$/.test(u)?' = '+cm/100+' m':/^(毫米|mm)$/.test(u)?' = '+cm*10+' mm':'';
+   return t('先把米换成厘米，再相加。','Convert meters to centimeters, then add.')+'\n'+a+' × 100 + '+b+' = '+cm+' cm'+more;
+ }
+ const compare=q.match(/^(\d{1,3})\s*\/\s*(\d{1,3})\s*(?:和|与|vs\.?|or|[?<>])\s*(\d{1,3})\s*\/\s*(\d{1,3})\s*(?:哪个大|谁大|谁更大|哪个更大|比较大小)?$/);
+ if(compare){
+   const [a,b,c,d]=compare.slice(1).map(Number);
+   if(!b||!d)return t('分母不能为 0。','A denominator cannot be zero.');
+   const sign=a*d===c*b?'=':a*d>c*b?'>':'<';
+   return t('先通分，再比较分子。','Compare the numerators over a common denominator.')+
+    '\n'+a+'/'+b+' = '+a*d+'/'+(b*d)+'\n'+c+'/'+d+' = '+c*b+'/'+(b*d)+'\n'+a+'/'+b+' '+sign+' '+c+'/'+d;
+ }
+ const area=q.match(/^(?:(?:长方形)?长|area of |perimeter of )\s*(\d{1,4})\s*(厘米|毫米|米|cm|mm|m)\s*[,，]?\s*(?:宽|x|×|\*)\s*(\d{1,4})\s*(厘米|毫米|米|cm|mm|m)\s*[,，]?\s*(?:求?(?:面积|周长)(?:是?多少|是多大)?|area|perimeter)?$/);
+ if(area){
+   const [,a,u,b,v]=area;
+   const unit=x=>({米:'m',厘米:'cm',毫米:'mm'}[x]||x);
+   if(!Number(a)||!Number(b))return t('长和宽都需要大于零。','Both sides must be positive.');
+   if(unit(u)!==unit(v))return t('两个单位不同，请先把长和宽换成相同单位。','Convert both sides to the same unit first.');
+   if((/周长|perimeter/.test(q))&&(/面积|area/.test(q)))return '';
+   if(/周长|perimeter/.test(q)){
+     return t('长方形周长 = (长 + 宽) × 2。','Perimeter = (length + width) × 2.')+
+       '\n('+a+' + '+b+') × 2 = '+(2*(Number(a)+Number(b)))+' '+unit(u);
+   }
+   return t('长方形面积 = 长 × 宽。','Area = length × width.')+'\n'+a+' × '+b+' = '+(a*b)+' '+unit(u)+'²';
+ }
+ const frac=q.match(/^(\d{1,3})\s*\/\s*(\d{1,3})\s*([+\-−])\s*(\d{1,3})\s*\/\s*(\d{1,3})\s*(?:=|等于多少)?$/);
+ if(frac){
+   const a=Number(frac[1]),b=Number(frac[2]),c=Number(frac[4]),d=Number(frac[5]),op=frac[3];
+   if(!b||!d)return t('分母不能为 0。请先检查等分的份数。','A denominator cannot be zero. Check the number of parts.');
+   const gcd=(x,y)=>y?gcd(y,x%y):x;
+   const den=b*d/gcd(b,d),left=a*(den/b),right=c*(den/d),n=op==='+'?left+right:left-right;
+   const factor=gcd(Math.abs(n),den);
+   const lead=b===d?t('同分母分数相加减，分母保持不变。','Keep the common denominator. Combine the numerators.'):
+     t('先通分。分母的最小公倍数是 ','Use a common denominator. The least common multiple is ')+den+
+     '\n'+a+'/'+b+' = '+left+'/'+den+'\n'+c+'/'+d+' = '+right+'/'+den;
+   const answer=den===factor?String(n/factor):(n/factor)+'/'+(den/factor);
+   const raw=n+'/'+den;
+   return lead+'\n('+left+' '+op+' '+right+') / '+den+' = '+raw+(raw===answer?'':' = '+answer);
+ }
+ return '';
+}
+// Repaint only the tutor. Keep drafts typed during a slow model response.
+function refreshTutor(sent=false){
+ const panel=document.querySelector('aside.tutor');
+ if(!panel)return;
+ const input=$('question'),draft=sent?'':input.value;
+ const focused=input===document.activeElement;
+ const cursor=input.selectionStart;
+ panel.outerHTML=tutor();
+ $('messages').scrollTop=$('messages').scrollHeight;
+ const next=$('question');next.value=draft;
+ if(focused||sent){
+   next.focus({preventScroll:true});
+   if(!sent)next.setSelectionRange(cursor,cursor);
+ }
+}
+async function ask(txt){
+ const q=txt.trim();if(pending||!q)return;
+ const u=retrieve(q),g=generation;
+ const worked=workedExample(q);
+ const fallback=worked?{label:t('本地计算','Offline calculation'),s:worked}:{label:t('本地课程','Local lesson')+(u?' · '+u.title:''),s:u?[u.rule,u.lead,u.tip].join('\n'):t('目前离线课程覆盖分数、长度换算和长方形面积。试试输入“1/3 + 1/6”或“长5厘米，宽3厘米，面积是多少？”','Offline topics include fractions, length and area. Try “1/4 + 2/4” or “2 m to cm”.')};
+ // Keep the last twenty exchanges on this shared device.
+ if(messages.length>=40)messages.splice(0,messages.length-38);
+ messages.push({s:q,user:true});
+ if(!network){messages.push(fallback);refreshTutor(true);return}
+ pending=true;refreshTutor(true);
+ const controller=chatController=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),32000);
+ try{
+ const res=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,english:!!en,context:u?[u.rule,u.lead,u.tip].join(' '):''}),signal:controller.signal});
+ if(!res.ok)throw Error();let result=await res.json();if(g!==generation)return;
+ if(typeof result.answer!=='string'||!result.answer.trim())throw Error();
+ messages.push({label:t('AI 生成 · 请核对','AI answer · Check the result'),s:result.answer});
+ }catch{if(g!==generation)return;messages.push({...fallback,label:t('连接失败，已改用本地课程','Connection failed · Offline lesson')});network=false}
+ finally{clearTimeout(timeout);if(chatController===controller)chatController=null}
+ if(g===generation){pending=false;refreshTutor()}
+}
+function settings(){
+ openBox(t('学习设置','Settings'),`<h3>${t('辅导方式','Tutoring mode')}</h3>
+ <p>${t('离线模式按关键词查找内置数学讲解，不会调用大模型。','Offline mode finds matching explanations in the built-in lessons. It does not call a model.')}</p>
+ <label class="toggle"><input type="checkbox" id="online" ${network?'checked':''} ${server?'':'disabled'}>${t('开启已配置的 AI 服务','Use the configured AI service')}</label>
+ <p class="muted">${!server?t('双击版仅支持离线模式。要使用模型，请按 README 配置 .env 后运行启动脚本。','The standalone file works offline only. To connect a model, set up .env and start the local server as described in README.'):t('请由成人配置 .env。开启后将当前问题和匹配的教材发送给所选模型，云端可能收费。请勿输入个人信息。','An adult should configure .env. Enabling AI sends each question and matched lesson to that model. Cloud charges may apply. Avoid personal details.')}</p>
+ <div id="configState" role="status"></div>
+ <div class="actions">${btn(t('保存设置','Save settings'),'applyMode()')}${btn(t('清空当前学习记录','Clear my progress'),'erase()','secondary')}</div>`)
+}
+async function applyMode(){
+ const control=$('online'),on=control.checked,version=generation;
+ const valid=()=>control.isConnected&&$('dialog').open&&version===generation&&control.checked===on;
+ if(on){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4500);
+ try{let res=await fetch('/status',{signal:controller.signal});if(!res.ok||!(await res.json()).ready)throw Error()}
+ catch{if(!valid())return;$('configState').textContent=t('还未配置模型。请查看 README 并重启本地服务。','Model not configured. Check README and restart the local server.');return}
+ finally{clearTimeout(timer)}
+ }
+ if(!valid())return;
+ network=on;chatReset();closeBox();render();toast(t('设置已保存','Settings saved'))
+}
+function erase(){if(confirm(t('清空当前档案的答题、测量和聊天记录？','Clear answers, measurements and chat for this learner?'))){data.profiles[data.current]={...learner(p().name),interests:p().interests,goal:p().goal};choose(data.current)}}
+
+render();</script></body></html>
